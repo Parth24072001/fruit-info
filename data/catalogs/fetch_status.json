@@ -1,0 +1,58 @@
+{
+  "fruitsdex_sitemap": {
+    "ok": true,
+    "status": 200,
+    "final": "https://fruitsdex.com/sitemap.xml",
+    "bytes": 17952
+  },
+  "taami_sitemap": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.taamiberry.com/sitemap.xml",
+    "bytes": 50072
+  },
+  "frutopedia": {
+    "ok": true,
+    "status": 200,
+    "final": "https://frutopedia.com/en/fruits",
+    "bytes": 281291
+  },
+  "fruitsinfo": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fruitsinfo.com/full-list-of-fruits.html",
+    "bytes": 100900
+  },
+  "fruitguides": {
+    "ok": false,
+    "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1129)>"
+  },
+  "foodprint": {
+    "ok": true,
+    "status": 200,
+    "final": "https://foodprint.org/eating-sustainably/real-food-encyclopedia/fruits/",
+    "bytes": 96860
+  },
+  "haveaplant": {
+    "ok": false,
+    "error": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+  },
+  "fncd": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fruitandnutlist.org/data/ajax-response",
+    "bytes": 43161
+  },
+  "freshie": {
+    "ok": true,
+    "status": 200,
+    "final": "https://freshiefruit.com/varieties/",
+    "bytes": 121944
+  },
+  "fruitlore": {
+    "ok": true,
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/",
+    "bytes": 960714
+  }
+}

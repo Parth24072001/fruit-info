@@ -2,7 +2,7 @@
 
 Fruit Info is a one-page website that collects fruit names, tasting notes, photos, YouTube videos, Shorts, and Instagram posts from public Fitshortie channels.
 
-The site lives in `index.html` and loads the full fruit records from `data/fruits.json`.
+The site lives in `index.html` and loads fruit records from `data/fruits.jsonl`. Sources and media also live in JSONL files. The database design for those records is in `db-design.md`. After the catalog pass, the JSONL library holds 643 fruits from the competitor catalogs listed in `readme.md`.
 
 ## Sources
 
@@ -13,9 +13,9 @@ These links come from `readme.md`:
 - Instagram: [@miamifruit](https://www.instagram.com/miamifruit/?hl=en)
 - Instagram: [@fruithuntersco](https://www.instagram.com/fruithuntersco/?hl=en)
 
-The current website is built from Fitshortie posts, videos, and Shorts by Simon and Tina.
+Fitshortie posts, videos, and Shorts by Simon and Tina remain the main tasting-note source. Miami Fruit and Fruit Hunters posts are also linked.
 
-`readme.md` also lists public fruit reference sites used as research starting points, including FruitsDex, USDA FoodData Central, GBIF, Plants of the World Online, and ICMR-NIN.
+`readme.md` lists the public fruit reference sites reviewed for this update, including FruitsDex, TaamiBerry, FruitLore, Frutopedia, FruitsInfo, FoodPrint, Freshie, Have A Plant, USDA FoodData Central, GBIF, Plants of the World Online, and ICMR-NIN. Each fruit card now links the matching competitor pages for that fruit.
 
 ## What the website shows
 
@@ -23,11 +23,13 @@ Open the site through a local server. The page has these sections:
 
 1. **Hero** — project intro, channel links, and a Fitshortie video thumbnail
 2. **About** — Simon and Tina, the fruit hunters behind Fitshortie
-3. **Fruit library** — 26 fruit cards with photos, taste notes, and how the fruit is eaten
+3. **Fruit library** — catalog fruit cards with photos, scientific names, taste notes, calories, and season
 4. **Fruit tools** — comparison, nutrition calculator, and seasonal calendar
-5. **YouTube videos** — recent Fitshortie uploads with thumbnails
-6. **YouTube Shorts** — short fruit openings and tastings
-7. **Instagram** — public captions from @fitshortie, with links back to the original posts
+5. **Guides** — how to tell when fruit is ripe and how to store it
+6. **YouTube videos** — recent Fitshortie uploads with thumbnails
+7. **YouTube Shorts** — short fruit openings and tastings
+8. **Instagram** — public captions from @fitshortie, @miamifruit, and @fruithuntersco
+9. **Research sources** — the encyclopedia and scientific sites used to check the records
 
 Each fruit card opens a detail view with:
 
@@ -35,11 +37,12 @@ Each fruit card opens a detail view with:
 - tasting note from the original post or video
 - how they open or eat the fruit
 - a link to the source video or Instagram post
+- links to the competitor and scientific pages used for that fruit
 - the complete fruit information fields listed below
 
 ## Complete fruit information fields
 
-Every fruit record in `data/fruits.json` uses these 14 groups.
+Every fruit record in `data/fruits.jsonl` uses these 14 groups.
 
 ### 1. Basic Information
 
@@ -128,7 +131,7 @@ Unknown values stay empty in the dataset and show as **Not available from curren
 - Pomegranate
 - Pink coconut
 
-The fruit library also has search and filters: All, Sweetest, Weirdest, Bali, Southeast Asia, and Americas.
+The fruit library also has search, A-to-Z browsing, and filters: All, Sweetest, Weirdest, Bali, Southeast Asia, Americas, and A to Z.
 
 ## YouTube videos on the site
 
@@ -169,7 +172,13 @@ To rebuild the dataset after editing the generator:
 
 ```bash
 python3 scripts/build_fruit_data.py
+python3 scripts/export_jsonl.py
+python3 scripts/combine_sources.py
+python3 scripts/expand_catalog.py
+python3 scripts/clean_catalog_records.py
 ```
+
+The planned database tables, keys, and JSON mapping are documented in `db-design.md`.
 
 ## Notes
 

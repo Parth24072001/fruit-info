@@ -1,0 +1,21 @@
+{"id": "SRC-YT-FIT", "type": "youtube", "name": "Fitshortie", "url": "https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw", "role": "Tasting notes, videos, and Shorts"}
+{"id": "SRC-IG-FIT", "type": "instagram", "name": "Fitshortie", "url": "https://www.instagram.com/fitshortie/?hl=en", "role": "Public fruit captions and reels"}
+{"id": "SRC-IG-MIA", "type": "instagram", "name": "Miami Fruit", "url": "https://www.instagram.com/miamifruit/?hl=en", "role": "Rare tropical fruit growing and tasting posts from South Florida"}
+{"id": "SRC-IG-FH", "type": "instagram", "name": "Fruit Hunters Co", "url": "https://www.instagram.com/fruithuntersco/?hl=en", "role": "Rare tropical fruit harvest posts and ripening notes"}
+{"id": "SRC-FDX", "type": "encyclopedia", "name": "FruitsDex", "url": "https://fruitsdex.com/", "role": "Botanical encyclopedia with sourced nutrition and taxonomy"}
+{"id": "SRC-TAMI", "type": "encyclopedia", "name": "TaamiBerry", "url": "https://www.taamiberry.com/", "role": "Practical fruit encyclopedia with comparison and nutrition tools"}
+{"id": "SRC-FINFO", "type": "encyclopedia", "name": "FruitsInfo", "url": "https://fruitsinfo.com/", "role": "Tropical and exotic fruit information"}
+{"id": "SRC-LORE", "type": "encyclopedia", "name": "FruitLore", "url": "https://fruitlore.com/", "role": "Season, ripeness, and nutrition encyclopedia"}
+{"id": "SRC-PRINT", "type": "encyclopedia", "name": "FoodPrint", "url": "https://foodprint.org/eating-sustainably/real-food-encyclopedia/fruits/", "role": "Fruit encyclopedia with growing and food-system notes"}
+{"id": "SRC-FRUTO", "type": "encyclopedia", "name": "Frutopedia", "url": "https://frutopedia.com/en/", "role": "A-Z fruit catalog with nutrients"}
+{"id": "SRC-GUIDE", "type": "encyclopedia", "name": "FruitGuides", "url": "https://fruitguides.com/", "role": "Fruit directory with season and region notes"}
+{"id": "SRC-FRESH", "type": "encyclopedia", "name": "Freshie Fruit", "url": "https://freshiefruit.com/", "role": "Fruit encyclopedia organized by variety, origin, pairing, and season"}
+{"id": "SRC-PLANT", "type": "guide", "name": "Have A Plant", "url": "https://fruitsandveggies.org/", "role": "How to select, store, and serve produce"}
+{"id": "SRC-FNCD", "type": "cultivar", "name": "Fruit and Nut Cultivars Database", "url": "https://www.fruitandnutlist.org/", "role": "Cultivar names, origins, and descriptions"}
+{"id": "SRC-PIPPIN", "type": "cultivar", "name": "Orange Pippin", "url": "https://www.orangepippin.com/", "role": "Apple, pear, plum, and cherry variety notes"}
+{"id": "SRC-RFCI", "type": "rare-fruit", "name": "Rare Fruit Council International", "url": "https://www.rarefruit.org/", "role": "Rare and tropical fruit growing community"}
+{"id": "SRC-GBIF", "type": "taxonomy", "name": "GBIF", "url": "https://www.gbif.org/", "role": "Accepted scientific names and taxonomy"}
+{"id": "SRC-KEW", "type": "taxonomy", "name": "Plants of the World Online", "url": "https://powo.science.kew.org/", "role": "Accepted names, family, and native range"}
+{"id": "SRC-USDA", "type": "nutrition", "name": "USDA FoodData Central", "url": "https://fdc.nal.usda.gov/", "role": "Public nutrition tables per 100 g"}
+{"id": "SRC-FAO", "type": "agriculture", "name": "FAO", "url": "https://www.fao.org/", "role": "Food, agriculture, and production context"}
+{"id": "SRC-NIN", "type": "nutrition", "name": "ICMR-NIN", "url": "https://www.nin.res.in/", "role": "Indian nutrition research and IFCT 2017"}

@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fruit varieties · 37 culinary fruits indexed</title>
+<meta name="description" content="Encyclopedia of culinary fruit varieties — apples, pears, stone fruits, citrus, berries, tropicals, melons. Origin, peak season, characteristic flavor, and what serious eaters know.">
+<link rel="canonical" href="https://freshiefruit.com/varieties/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://freshiefruit.com/varieties/">
+<meta property="og:title" content="Fruit varieties · 37 culinary fruits indexed">
+<meta property="og:description" content="Encyclopedia of culinary fruit varieties — apples, pears, stone fruits, citrus, berries, tropicals, melons. Origin, peak season, characteristic flavor, and what serious eaters know.">
+<meta property="og:site_name" content="Freshie Fruit">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fruit varieties · 37 culinary fruits indexed">
+<meta name="twitter:description" content="Encyclopedia of culinary fruit varieties — apples, pears, stone fruits, citrus, berries, tropicals, melons. Origin, peak season, characteristic flavor, and what serious eaters know.">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#faf6ed">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap">
+
+<style>
+
+:root {
+  /* Base palette — cream + leaf green + warm brown (site-wide) */
+  --paper:           #faf6ed;
+  --paper-bright:    #fcf9f1;
+  --paper-shade:     #ede5d0;
+  --ink:             #1f2417;
+  --ink-soft:        #3d4634;
+  --ink-muted:       #6f7864;
+  --hairline:        #d4cab1;
+  --accent-deep:     #3d6b3a;
+  --accent-darker:   #2e5429;
+  --accent-lighter:  #5a8a4f;
+  --warm-brown:      #8a6a4a;
+  --warm-brown-dk:   #6b4f33;
+
+  /* Seasonal accents — used by body[class*="season-"] overrides */
+  --season-spring-primary:    #5a8a3a;
+  --season-spring-secondary:  #e8a5b8;
+  --season-summer-primary:    #c2353f;
+  --season-summer-secondary:  #f0c84a;
+  --season-fall-primary:      #c47935;
+  --season-fall-secondary:    #8a4023;
+  --season-winter-primary:    #e8742a;
+  --season-winter-secondary:  #2a5b66;
+
+  /* Type system */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:    'JetBrains Mono', 'SF Mono', Consolas, monospace;
+}
+
+/* Seasonal accent overrides — applied via body class on Seasonality pages */
+body.season-spring {
+  --accent-deep:    var(--season-spring-primary);
+  --accent-darker:  #4a7530;
+  --season-accent-secondary: var(--season-spring-secondary);
+}
+body.season-summer {
+  --accent-deep:    var(--season-summer-primary);
+  --accent-darker:  #a02832;
+  --season-accent-secondary: var(--season-summer-secondary);
+}
+body.season-fall {
+  --accent-deep:    var(--season-fall-primary);
+  --accent-darker:  #a3622c;
+  --season-accent-secondary: var(--season-fall-secondary);
+}
+body.season-winter {
+  --accent-deep:    var(--season-winter-primary);
+  --accent-darker:  #c25e1f;
+  --season-accent-secondary: var(--season-winter-secondary);
+}
+
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0;
+  font-family: var(--font-body);
+  font-size: 16px; line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: var(--accent-deep); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* Top nav */
+.site-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(250, 246, 237, 0.96);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+  border-bottom: 1px solid var(--hairline);
+}
+.site-nav-inner {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 28px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.site-brand {
+  font-family: var(--font-display);
+  font-weight: 700; font-size: 19px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.site-brand:hover { text-decoration: none; color: var(--accent-deep); }
+.site-brand em {
+  font-style: italic; color: var(--accent-deep); font-weight: 500;
+}
+
+.site-nav-links {
+  display: flex; gap: 22px; align-items: center;
+}
+.site-nav-links a {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.site-nav-links a:hover { color: var(--accent-deep); text-decoration: none; }
+
+/* Crumbs */
+.crumbs {
+  font-family: var(--font-mono);
+  font-size: 10px; letter-spacing: 0.18em;
+  text-transform: uppercase; font-weight: 600;
+  color: var(--ink-muted);
+  margin: 0 0 18px 0;
+}
+.crumbs a { color: var(--ink-muted); }
+.crumbs a:hover { color: var(--accent-deep); }
+.crumbs .sep { color: var(--hairline); margin: 0 8px; }
+
+/* Headings */
+.h-display {
+  font-family: var(--font-display);
+  font-weight: 700; letter-spacing: -0.02em;
+  color: var(--ink); margin: 0;
+}
+
+/* Hero deck (italic serif tagline) */
+.hero-deck {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(18px, 2.4vw, 22px);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: 760px;
+  margin: 0 auto 28px;
+}
+
+/* Format card — info strip used on landing/profile pages */
+.format-card {
+  background: var(--paper-bright);
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+.fc-row {
+  display: flex; flex-wrap: wrap;
+  gap: 4px 18px;
+}
+.fc-item {
+  padding: 8px 12px;
+  flex: 1 1 auto;
+  min-width: 120px;
+}
+.fc-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.fc-val {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+/* Pills */
+.pill {
+  display: inline-block;
+  padding: 6px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-soft);
+  background: var(--paper-bright);
+  border: 1px solid var(--hairline);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.pill:hover {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+}
+.pill-row {
+  display: flex; flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Entry cards (used in directories) */
+.entry-card {
+  display: block;
+  background: var(--paper-bright);
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: all 0.12s;
+}
+.entry-card:hover {
+  border-color: var(--accent-deep);
+  box-shadow: 0 3px 8px rgba(61, 107, 58, 0.07);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* Action buttons */
+.action-btn {
+  display: inline-block;
+  padding: 11px 20px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 700;
+  background: var(--accent-deep);
+  color: var(--paper-bright);
+  border: none; border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+.action-btn:hover {
+  background: var(--accent-darker);
+  text-decoration: none;
+}
+.action-btn-secondary {
+  background: transparent;
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+}
+.action-btn-secondary:hover {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+  background: var(--paper-bright);
+}
+
+/* Footer */
+.site-footer {
+  background: var(--paper-shade);
+  border-top: 1px solid var(--hairline);
+  margin-top: 64px;
+  padding: 36px 28px;
+}
+.site-footer-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex; flex-wrap: wrap;
+  gap: 24px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 16px; font-weight: 600;
+  color: var(--ink);
+}
+.footer-brand em { font-style: italic; color: var(--accent-deep); }
+.footer-nav {
+  display: flex; flex-wrap: wrap; gap: 16px;
+}
+.footer-nav a {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.footer-nav a:hover { color: var(--accent-deep); }
+.footer-portfolio {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-top: 16px;
+  width: 100%;
+}
+.footer-portfolio a {
+  color: var(--ink-muted);
+}
+.footer-portfolio a:hover { color: var(--accent-deep); }
+
+@media (max-width: 760px) {
+  .container { padding: 0 20px; }
+  .site-nav-inner { padding: 0 20px; }
+  .site-nav-links { gap: 14px; }
+  .site-nav-links a { font-size: 10px; letter-spacing: 0.12em; }
+}
+
+</style>
+
+<style>
+.filter-bar {
+  position: sticky; top: 60px; z-index: 40;
+  background: rgba(250, 246, 237, 0.96);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+  border-bottom: 1px solid var(--hairline);
+  margin: 0 -28px 16px; padding: 10px 28px;
+}
+.filter-row-top { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 0; }
+.search-input {
+  flex: 1 1 280px; min-width: 0;
+  padding: 11px 14px; border: 1px solid var(--hairline); border-radius: 6px;
+  font-family: inherit; font-size: 14px;
+  background: var(--paper-bright); color: var(--ink);
+}
+.search-input:focus { outline: none; border-color: var(--accent-deep); box-shadow: 0 0 0 3px rgba(61, 107, 58, 0.18); }
+.filter-row-bottom { display: flex; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
+.filter-bar .filter-row-bottom { display: none; margin-top: 12px; }
+.filter-bar.filters-open .filter-row-bottom { display: flex; }
+.filter-toggle { padding: 9px 14px; border: 1px solid var(--hairline); border-radius: 6px; font-family: inherit; font-size: 13px; background: var(--paper-bright); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.filter-toggle:hover { border-color: var(--accent-deep); }
+.filter-toggle[aria-expanded="true"] { border-color: var(--accent-deep); color: var(--accent-deep); }
+.filter-toggle .ft-caret { display: inline-block; transition: transform .18s; }
+.filter-toggle[aria-expanded="true"] .ft-caret { transform: rotate(180deg); }
+.lineage-link { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border-radius: 6px; font-family: inherit; font-size: 13px; font-weight: 600; text-decoration: none; background: var(--accent-deep); color: var(--paper-bright); white-space: nowrap; transition: background .15s; }
+.lineage-link:hover { background: var(--ink); }
+.lineage-link svg { width: 15px; height: 15px; }
+.pill-row-tight { gap: 6px; }
+.pill-cat[aria-pressed="true"] {
+  background: var(--accent-deep); color: var(--paper-bright); border-color: var(--accent-deep);
+}
+.pill-sig[aria-pressed="true"] {
+  background: var(--warm-brown); color: var(--paper-bright); border-color: var(--warm-brown);
+}
+.pill-sweet[aria-pressed="true"] {
+  background: var(--warm-brown-dk); color: var(--paper-bright); border-color: var(--warm-brown-dk);
+}
+.filter-clear {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--ink-muted);
+  background: transparent; border: none; padding: 6px 10px; cursor: pointer; border-radius: 4px;
+  margin-left: auto;
+}
+.filter-clear:hover { color: var(--accent-deep); background: var(--paper-shade); }
+.filter-clear[hidden] { display: none !important; }
+.results-meta {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--ink-muted);
+  margin-bottom: 14px; padding: 4px 0;
+}
+
+.cat-section { margin-bottom: 36px; }
+.cat-heading {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(20px, 2.4vw, 24px);
+  letter-spacing: -0.015em;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+.cat-label { color: var(--ink); }
+.cat-count {
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--ink-muted); font-weight: 700;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.variety-card {
+  padding: 18px 20px;
+}
+.card-eyebrow {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.cat-pill { color: var(--accent-deep); }
+.card-eyebrow .dot { color: var(--hairline); }
+.sig-foundational { color: var(--warm-brown-dk); }
+.sig-established { color: var(--ink-muted); }
+.sig-niche { color: var(--ink-muted); font-style: italic; }
+
+.card-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(18px, 2.2vw, 22px);
+  letter-spacing: -0.015em;
+  line-height: 1.18;
+  color: var(--ink);
+  margin: 0 0 6px 0;
+}
+
+.sweetness-line {
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 10px;
+}
+.sweetness-label {
+  font-family: var(--font-mono); font-size: 9px;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-muted); font-weight: 700;
+}
+.sweetness-dots {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--warm-brown);
+}
+
+.card-flavor {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin: 0 0 12px 0;
+}
+
+.card-meta {
+  font-size: 13px;
+  line-height: 1.45;
+  border-top: 1px solid var(--hairline);
+  padding-top: 10px;
+}
+.card-meta-row {
+  display: flex; gap: 8px; margin-bottom: 3px;
+}
+.card-meta-label {
+  font-family: var(--font-mono); font-size: 9px;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-muted); font-weight: 700;
+  flex-shrink: 0;
+  min-width: 38px;
+  padding-top: 2px;
+}
+.card-meta-val { color: var(--ink); }
+
+.empty-state {
+  text-align: center; padding: 60px 24px;
+  background: var(--paper-bright); border: 1px solid var(--hairline);
+  border-radius: 6px; max-width: 500px; margin: 40px auto;
+}
+.empty-state-eyebrow {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.25em;
+  text-transform: uppercase; color: var(--accent-deep); margin-bottom: 10px;
+}
+.empty-state h3 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 22px; margin-bottom: 10px; letter-spacing: -0.015em;
+}
+.empty-state p { color: var(--ink-soft); margin-bottom: 18px; line-height: 1.55; }
+
+@media (max-width: 760px) {
+  .filter-bar { margin-left: -20px; margin-right: -20px; padding: 12px 20px; top: 56px; }
+  .card-grid { grid-template-columns: 1fr; }
+}
+</style>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5MC5X7LX75"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-5MC5X7LX75');
+</script>
+<link rel="alternate" hreflang="en" href="https://freshiefruit.com/varieties/">
+<link rel="alternate" hreflang="es" href="https://freshiefruit.com/es/varieties/">
+<link rel="alternate" hreflang="de" href="https://freshiefruit.com/de/varieties/">
+<link rel="alternate" hreflang="fr" href="https://freshiefruit.com/fr/varieties/">
+<link rel="alternate" hreflang="it" href="https://freshiefruit.com/it/varieties/">
+<link rel="alternate" hreflang="pt" href="https://freshiefruit.com/pt/varieties/">
+<link rel="alternate" hreflang="ja" href="https://freshiefruit.com/ja/varieties/">
+<link rel="alternate" hreflang="zh-Hans" href="https://freshiefruit.com/zh/varieties/">
+<link rel="alternate" hreflang="x-default" href="https://freshiefruit.com/varieties/">
+<link rel="stylesheet" href="/assets/freshie-parity.css?v=9">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a href="/" class="site-brand">Freshie <em>Fruit</em></a>
+    <div class="site-nav-links">
+      <a href="/varieties/">Varieties</a>
+      <a href="/apples/lineage/">Lineage</a>
+      <a href="/categories/">Categories</a>
+      <a href="/origins/">Origins</a>
+      <a href="/pairings/">Pairings</a>
+      <a href="/seasonality/">Seasonality</a>
+      <a href="/guides/">Guides</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container" style="padding-top: 32px; padding-bottom: 80px;">
+<nav class="crumbs"><a href="/">Freshie Fruit</a><span class="sep">/</span><span>Varieties</span></nav>
+
+<h1 class="h-display" style="font-size: clamp(36px, 5.5vw, 56px); margin-bottom: 14px;">Fruit <em>varieties</em></h1>
+<p class="hero-deck" style="margin-left: 0; text-align: left; max-width: 760px; margin-bottom: 32px;">
+37 culinary fruit varieties across 9 category buckets &mdash; apples, pears, stone fruits, citrus, berries, tropicals, melons, and the edge-case fruits that occupy their own editorial territory. Each entry covers origin, peak season, characteristic flavor, and what serious eaters know about the variety.
+</p>
+
+<div class="format-card" style="margin-bottom: 24px;">
+  <div class="fc-row">
+    <div class="fc-item"><div class="fc-label">Varieties</div><div class="fc-val">37</div></div>
+    <div class="fc-item"><div class="fc-label">Categories</div><div class="fc-val">9</div></div>
+    <div class="fc-item"><div class="fc-label">Foundational</div><div class="fc-val">19</div></div>
+    <div class="fc-item"><div class="fc-label">Established</div><div class="fc-val">18</div></div>
+  </div>
+</div>
+
+<div class="filter-bar" id="filterBar">
+  <div class="filter-row-top">
+    <input type="search" id="searchInput" class="search-input" placeholder="Search by name, region, flavor, or use..." autocomplete="off" aria-label="Search varieties">
+    <button type="button" id="filterToggle" class="filter-toggle" aria-expanded="false" aria-controls="filterPills">Filters <span class="ft-caret">&#9662;</span></button>
+    <a class="lineage-link" href="/apples/lineage/" aria-label="Explore the apple lineage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M12 7v4M12 11H6.5a.5.5 0 0 0-.5.5V17M12 11h5.5a.5.5 0 0 1 .5.5V17"/></svg>Apple lineage</a><a class="lineage-link" href="/pears/lineage/" aria-label="Explore the pear lineage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M12 7v4M12 11H6.5a.5.5 0 0 0-.5.5V17M12 11h5.5a.5.5 0 0 1 .5.5V17"/></svg>Pear lineage</a>
+  </div>
+  <div class="filter-row-bottom" id="filterPills">
+    <div class="pill-row pill-row-tight" role="group" aria-label="Filter by category">
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="pome-fruits" aria-pressed="false">Pome fruits (7)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="stone-fruits" aria-pressed="false">Stone fruits (7)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="berries" aria-pressed="false">Berries (4)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="citrus" aria-pressed="false">Citrus (6)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="tropical-fruits" aria-pressed="false">Tropical fruits (5)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="melons" aria-pressed="false">Melons (3)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="grapes-and-vine" aria-pressed="false">Grapes & vine (1)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="figs-and-pomes-exotic" aria-pressed="false">Figs & exotic (3)</button>
+      <button class="pill pill-cat" data-filter-type="cat" data-filter-value="avocado" aria-pressed="false">Avocado (1)</button>
+    </div>
+    <div class="pill-row pill-row-tight" role="group" aria-label="Filter by significance">
+      <button class="pill pill-sig" data-filter-type="sig" data-filter-value="foundational" aria-pressed="false">Foundational (19)</button>
+      <button class="pill pill-sig" data-filter-type="sig" data-filter-value="established" aria-pressed="false">Established (18)</button>
+    </div>
+    <div class="pill-row pill-row-tight" role="group" aria-label="Filter by sweetness">
+      <button class="pill pill-sweet" data-filter-type="sweet" data-filter-value="low" aria-pressed="false">Tart (1-2) (4)</button>
+      <button class="pill pill-sweet" data-filter-type="sweet" data-filter-value="med" aria-pressed="false">Balanced (3) (6)</button>
+      <button class="pill pill-sweet" data-filter-type="sweet" data-filter-value="high" aria-pressed="false">Sweet (4-5) (27)</button>
+    </div>
+    <button class="filter-clear" id="clearFilters" aria-label="Clear all filters" hidden>Clear filters</button>
+  </div>
+</div>
+
+<div class="results-meta" id="resultsMeta" aria-live="polite">37 varieties</div>
+
+<div id="varietiesContainer" role="region" aria-label="Varieties listing">
+
+<section class="cat-section" data-cat="pome-fruits">
+  <h2 class="cat-heading">
+    <span class="cat-label">Pome fruits</span>
+    <span class="cat-count">7 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/bartlett-pear/" role="listitem"
+       data-slug="bartlett-pear"
+       data-cat="pome-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="bartlett pear bartlett williams pear (europe) sweet, classic pear aromatics (muskmelon, vanilla, floral); buttery when ripe berkshire, england (discovered ~1765); named after enoch bartlett in usa buttery and soft when ripe; firm when underripe green when underripe, golden when ripe fresh eating canning poaching cheese pairings fall salads bartlett is the world&#x27;s most widely grown pear variety and the archetypal pear in most consumers&#x27; minds. discovered in berkshire, england in the mid-1700s and introduced to america in the early 1800s by enoch bartlett (whose name it took), it accounts for the majority of us pear production. bartlett&#x27;s defining characteristic is its ripening behavior — unlike apples, pears ripen best off-tree, and bartlett develops its full buttery texture and floral sweetness only after picking. underripe bartletts are firm and starchy; properly ripened, they become rich, juicy, and aromatically complex. the variety is dual-purpose: most us pear canning uses bartletts, and the fresh-eating market is built on them. bartletts pair particularly well with blue cheeses, walnuts, and aged hard cheeses.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Bartlett pear</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet, classic pear aromatics (muskmelon, vanilla, floral); buttery when ripe</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">August-October</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, canning, poaching, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/fuji-apple/" role="listitem"
+       data-slug="fuji-apple"
+       data-cat="pome-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="fuji apple fuji sweet with low acidity; dense, honeyed; sometimes spice notes fujisaki, japan (developed 1939, released 1962) dense, firm, fine-grained yellow-green with red striping fresh eating snack lunchboxes salads long storage fuji is the world&#x27;s most-grown apple by volume, accounting for the largest single share of global apple production. bred in 1939 in japan as a cross between red delicious and ralls janet, it was released commercially in 1962 and has since become the dominant variety in china (the world&#x27;s largest apple producer) and a major export variety worldwide. fuji&#x27;s defining characteristic is exceptional storage stability — properly held in controlled atmosphere, fuji apples retain quality for 6-12 months, enabling year-round supply from a single harvest. the flavor is high-sweetness, low-acid, making it broadly approachable but less interesting than balanced varieties for serious eaters. texture is dense and crunchy. fuji&#x27;s commercial dominance has displaced more flavorful varieties from many markets, a pattern repeated across global commodity fruit production.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Fuji apple</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Sweet with low acidity; dense, honeyed; sometimes spice notes</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">October-November (US harvest); available…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, snack lunchboxes, salads, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/granny-smith-apple/" role="listitem"
+       data-slug="granny-smith-apple"
+       data-cat="pome-fruits"
+       data-significance="foundational"
+       data-sweet="low"
+       data-search="granny smith apple granny smith sharply tart, bright acidity, grassy-green notes; minimal sweetness eastwood, new south wales, australia (discovered ~1868 by maria ann smith) firm, crisp, dense bright green baking pies tarts savory salads waldorf salad cooking granny smith is the world&#x27;s most recognizable cooking apple. discovered as a chance seedling in maria ann smith&#x27;s australian orchard around 1868 and propagated commercially from there, it became the standard high-acid apple for baking and cooking applications globally. its bright green color, intense tartness, and firm texture (which holds up under heat without disintegrating) make it ideal for pies, tarts, and crumbles. eaten fresh, it&#x27;s polarizing — children often dislike its sharpness, while adults often appreciate the bright counterpoint to sweeter foods. granny smith is a primary cheese-board apple because its acid cuts through fat. storage stability is excellent (8-12 months in controlled atmosphere), making it a year-round commodity variety.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Granny Smith apple</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-2">●●○○○</span>
+      </div>
+      <p class="card-flavor">Sharply tart, bright acidity, grassy-green notes; minimal sweetness</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">October-November (US); available year-round from…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">baking, pies, tarts, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/honeycrisp-apple/" role="listitem"
+       data-slug="honeycrisp-apple"
+       data-cat="pome-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="honeycrisp apple honeycrisp sweet-tart balance with intense crisp juiciness; floral notes; subtle citrus on the finish minnesota, usa (developed 1960s, released 1991) crisp, juicy, explosive cell structure red-and-yellow mottled fresh eating salads cheese pairings school lunches honeycrisp is the apple that changed american apple consumption. developed at the university of minnesota over three decades and released commercially in 1991, it was bred specifically for explosive crisp texture rather than the keeping quality or production efficiency that drove earlier american apple breeding. the breakthrough was its unusually large cell structure, which produces an audible crunch and a burst of juice when bitten. honeycrisp transformed the apple aisle through the 2000s; its premium pricing (often double conventional varieties) demonstrated that consumers would pay substantially more for sensory quality. it triggered a wave of follow-on premium apple varieties — cosmic crisp, sweetango, pink lady — all chasing similar textural intensity. the variety is genuinely difficult to grow (susceptible to bitter pit, sunburn, and biennial bearing) which has kept supply tight and prices high.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Honeycrisp apple</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart balance with intense crisp juiciness; floral notes; subtle citrus on the finish</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">September-November (US)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, salads, cheese pairings, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/anjou-pear/" role="listitem"
+       data-slug="anjou-pear"
+       data-cat="pome-fruits"
+       data-significance="established"
+       data-sweet="med"
+       data-search="anjou pear d&#x27;anjou green anjou red anjou mild sweetness with citrus brightness; less aromatic than bartlett belgium or france (early 1800s) firm, dense, smooth green or red (two color forms) fresh eating cheese boards winter salads lunch packing anjou is the winter pear — the variety designed for long storage and late-season availability. where bartlett dominates the late-summer/early-fall pear market, anjou takes over from october through may, with controlled-atmosphere storage extending its market window. the flavor is milder than bartlett&#x27;s classic pear aromatics, with bright citrusy acidity replacing the floral richness. texture stays firm even at full ripeness, making anjou the easiest major pear to slice cleanly. the variety exists in two color forms — green anjou (the standard) and red anjou (a colored mutation that&#x27;s identical in flavor but visually distinct). both keep equally well. anjou is the standard pear for winter cheese boards and is the variety most likely to appear on us supermarket shelves january through april.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Anjou pear</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Mild sweetness with citrus brightness; less aromatic than Bartlett</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">October-May (longest storage of major pears)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, cheese boards, winter salads, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/bosc-pear/" role="listitem"
+       data-slug="bosc-pear"
+       data-cat="pome-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="bosc pear bosc kaiser alexander spicy, honey-sweet, nutty undertones; less floral than bartlett france or belgium (early 1800s) dense and firm even when fully ripe russeted brown baking poaching cheese pairings fall salads long storage bosc is the chef&#x27;s pear. distinctive russeted brown skin (sometimes called &quot;cinnamon-skinned&quot;) and dense flesh that holds its shape under heat make it the standard pear for baking, poaching, and roasting applications where bartlett would collapse into mush. the flavor is more complex than bartlett — spicy honeyed notes, occasional nutmeg or clove tones, less of the classic floral pear aroma. bosc pears can be eaten firm (unusual for european pears, which typically need full ripening) which makes them more flexible at home. storage life is excellent — properly held, boscs maintain quality for months. the variety is named after the french horticulturist louis bosc and has been grown commercially in north america since the late 1800s.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Bosc pear</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Spicy, honey-sweet, nutty undertones; less floral than Bartlett</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">September-February (long peak window)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">baking, poaching, cheese pairings, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/gala-apple/" role="listitem"
+       data-slug="gala-apple"
+       data-cat="pome-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="gala apple gala royal gala mild sweetness, low acid, floral notes; gentle and approachable greytown, new zealand (developed 1930s, released 1965) crisp but lighter than honeycrisp or fuji yellow with red-orange striping fresh eating school lunches children&#x27;s snack salads gala is the second-most-grown apple variety globally and the most common variety sold in many us supermarkets. bred in new zealand in the 1930s as a cross between kidd&#x27;s orange red and golden delicious, and released commercially in 1965, it became the early-season replacement for red delicious in american produce departments. gala&#x27;s strengths are gentle approachability — mild sweetness, low acidity, smaller size suited to children&#x27;s hands — and consistent quality from large commodity orchards. its weakness is that it lacks the textural intensity of honeycrisp or the keeping quality of fuji, making it a middle-market variety. gala apples bruise easily and have shorter peak quality windows than the keeping varieties.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Pome fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Gala apple</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Mild sweetness, low acid, floral notes; gentle and approachable</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">August-September (US harvest); available…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, school lunches, children&#x27;s snack, +1 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="stone-fruits">
+  <h2 class="cat-heading">
+    <span class="cat-label">Stone fruits</span>
+    <span class="cat-count">7 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/bing-cherry/" role="listitem"
+       data-slug="bing-cherry"
+       data-cat="stone-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="bing cherry bing deep sweet-tart balance, rich dark cherry flavor, classic cherry aromatics milwaukie, oregon, usa (developed 1875) firm, dense, crisp; meaty flesh dark mahogany red to nearly black fresh eating preserves pies clafoutis savory game pairings bing cherries are the standard sweet cherry of american agriculture. developed in 1875 by seth lewelling in oregon and named after his chinese orchard foreman, ah bing, the variety became the dominant pacific northwest cherry by the early 20th century. bings are characterized by dark mahogany color, dense crisp flesh, and a deep sweet-tart cherry flavor that defines what most american consumers think &quot;cherry&quot; tastes like. the harvest season is short — typically 3-6 weeks in late june and july — and tree-ripened bings have a quality that displaced california fresh-market cherries from many serious eaters in the second half of the 20th century. pacific northwest cherry growers ship globally during the brief window; chile produces counter-season cherries (december-january in northern hemisphere markets) to extend the year-round market.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Bing cherry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Deep sweet-tart balance, rich dark cherry flavor, classic cherry aromatics</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Mid-June to late July</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, preserves, pies, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/yellow-peach/" role="listitem"
+       data-slug="yellow-peach"
+       data-cat="stone-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="yellow peach yellow peach freestone peach sweet-tart balance, intense peach aromatics, slightly acidic skin china (cultivated 4,000+ years); commercial: georgia, california, south carolina usa juicy, fibrous, soft when ripe yellow flesh, red-orange skin with blush fresh eating grilling cobblers pies preserves savory pairings with prosciutto the yellow peach is the american summer fruit archetype. most us-grown peaches are freestone yellow peaches (the pit separates cleanly from the flesh, distinguishing them from clingstone varieties used primarily for canning). the summer peach window is short and quality-dependent — peak-of-season tree-ripened peaches are dramatically better than commercial peaches picked underripe for shipping, which never develop full sweetness. the yellow flesh contains carotenoids that provide both color and a subtle complexity beyond pure sugar. famous regional production includes georgia (the state&#x27;s marketing peach), california (industrial-scale commercial production), and south carolina (the largest actual production by volume). each region produces distinct varieties at slightly different ripening times.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Yellow peach</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart balance, intense peach aromatics, slightly acidic skin</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-August (US peak)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, grilling, cobblers, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/apricot/" role="listitem"
+       data-slug="apricot"
+       data-cat="stone-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="apricot apricot honey-sweet with mild tartness; floral aromatics; concentrated and intense when tree-ripe china and central asia (cultivated 4,000+ years); commercial: california, turkey, spain, iran soft, velvety, almost custardy when ripe orange flesh, orange-pink skin with occasional red blush fresh eating jams (most common preservation) mediterranean cuisine tagines drying compotes the apricot is one of the most disappointing commercial fruits to a serious eater — and one of the most rewarding when sourced well. tree-ripened apricots at peak season are floral, honey-sweet, and intensely aromatic, but their delicate skin and short shelf life make them nearly impossible to ship commercially. the supermarket apricot picked underripe will never develop full flavor; it remains firm, mealy, and bland regardless of subsequent storage time. this makes apricots one of the strongest arguments for farmers markets and local production. turkey is the world&#x27;s largest apricot producer (most production for drying), with california, spain, and iran as major fresh-market producers. the dried apricot trade is a different product entirely; consumers who only know dried apricots from grocery stores are often surprised by the perfumed quality of fresh tree-ripened fruit.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Apricot</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Honey-sweet with mild tartness; floral aromatics; concentrated and intense when tree-ripe</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Late May through July</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, jams (most common preservation), Mediterranean cuisine, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/japanese-plum/" role="listitem"
+       data-slug="japanese-plum"
+       data-cat="stone-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="japanese plum black plum red plum santa rosa plum friar plum sweet-tart with intensely juicy flesh; varies dramatically by variety from honeyed to wine-tart china (originally); spread to japan, developed for commercial use in 19th century juicy, sometimes meltingly soft red, purple, yellow, or black skin; yellow to red flesh fresh eating preserves umeboshi (japan) plum sauce tarts japanese plums are the standard fresh-eating plum in american markets. the species prunus salicina includes most named commercial varieties — santa rosa, friar, black beauty, methley — and these are distinct from european plums (prunus domestica), which are smaller, denser-fleshed, and more often used for prunes than fresh eating. japanese plums are characterized by larger size, juicier flesh, and a range of skin colors from yellow to nearly black. the santa rosa plum, developed by luther burbank in 1906, defined the american japanese plum market for decades. modern commercial production focuses on shipping-tolerant varieties; smaller specialty plums (genuine wine-tart, complex flavors) are found at farmers markets and specialty grocers. the dramatic flavor variation between varieties means &quot;plum&quot; is less informative than the specific cultivar name.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Japanese plum</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with intensely juicy flesh; varies dramatically by variety from honeyed to wine-tart</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">May-August (variety-dependent)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, preserves, umeboshi (Japan), +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/nectarine/" role="listitem"
+       data-slug="nectarine"
+       data-cat="stone-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="nectarine nectarine similar to peach but typically more intense, with slightly firmer texture and higher acid china; same species as peach with single-gene smooth-skin mutation firmer than peach, less fuzzy resistance yellow or white flesh, smooth red-orange skin fresh eating grilling salads stone-fruit medleys the nectarine is genetically a fuzzless peach — the smooth skin results from a single recessive gene difference from the standard peach genome. the flavor and flesh structure are typically similar to peach, with nectarines often (but not always) showing slightly more intense flavor, higher acidity, and firmer texture than their fuzzy cousins. like peaches, nectarines come in yellow-fleshed and white-fleshed varieties with the same general flavor distinctions. the smooth skin makes nectarines slightly easier to eat (no fuzz to deal with) and slightly more transparent for ripeness assessment by appearance. commercial nectarine production largely overlaps with peach production geographically — california and mediterranean countries are the major producers. nectarines have grown in popularity since the 1980s as consumer preference shifted toward smoother skins.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Nectarine</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Similar to peach but typically more intense, with slightly firmer texture and higher acid</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-August</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, grilling, salads, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/rainier-cherry/" role="listitem"
+       data-slug="rainier-cherry"
+       data-cat="stone-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="rainier cherry rainier honeyed sweetness with floral notes; lower acid than bing; delicate complexity washington state university (developed 1952, released 1960) firm but delicate; less dense than bing yellow with rosy blush fresh eating luxury desserts cherry preserves garnish rainier cherries are the premium-tier cherry — sweeter, more delicate, and significantly more expensive than bing. developed at washington state university in 1952 by crossing bing and van cherries, rainier was bred for a distinctive yellow-with-blush color and exceptional sweetness. the fruit&#x27;s delicate skin shows bruising and bird-damage easily, requiring intensive harvest care and inflating commercial costs. rainiers typically sell at 2-3× the price of bing cherries during their short summer season and are positioned as a luxury fruit (often packaged in protective layered containers like premium chocolates). the flavor is sweeter, less tart, and more floral than bing, with a honeyed quality that some consumers find more refined while others find less complex than the standard sweet cherry profile.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Rainier cherry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Honeyed sweetness with floral notes; lower acid than Bing; delicate complexity</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Late June through July</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, luxury desserts, cherry preserves, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/white-peach/" role="listitem"
+       data-slug="white-peach"
+       data-cat="stone-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="white peach white peach sweeter and floral, less acidic than yellow peaches; subtle, perfumed aromatics china; commercial varieties developed in 20th century delicate, juicy, easily bruised white flesh with pink near pit, red blush skin fresh eating bellini cocktails desserts delicate pairings white peaches are the more refined cousin of yellow peaches. sweeter, lower in acid, and floral rather than tart, white peaches deliver a more delicate flavor profile that some consumers prefer and others find lacking in complexity. the white flesh comes from absence of carotenoid pigments and is associated with lower acidity in most cultivars. texture is more delicate — white peaches bruise easily and have shorter peak windows than yellow peaches, which limits their commercial distribution. the classic bellini cocktail is made specifically with white peaches (the original harry&#x27;s bar version uses fresh white peach purée), reflecting their lighter, more perfumed character. in california, white peach production has expanded substantially since the 1990s as consumers have developed appreciation for the variety.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Stone fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">White peach</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Sweeter and floral, less acidic than yellow peaches; subtle, perfumed aromatics</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">July-August</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, Bellini cocktails, desserts, +1 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="berries">
+  <h2 class="cat-heading">
+    <span class="cat-label">Berries</span>
+    <span class="cat-count">4 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/blueberry/" role="listitem"
+       data-slug="blueberry"
+       data-cat="berries"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="blueberry blueberry highbush blueberry sweet-tart with characteristic blueberry aromatics; wild varieties more intense than commercial north america (native); commercial: maine, michigan, pacific northwest, chile, peru firm skin with juicy interior deep blue-purple with white bloom fresh eating muffins pancakes smoothies yogurt preserves savory pairings with game blueberries are north america&#x27;s native berry — uniquely western hemisphere in origin, unlike most fruits domesticated in eurasia or central asia. commercial highbush blueberries were developed in the early 20th century by elizabeth white and frederick coville in new jersey; wild lowbush blueberries (the maine &quot;wild blueberry&quot; of preserves and baking) are a distinct, smaller, more intensely flavored species. the commercial highbush blueberry industry has expanded dramatically since the 1990s, with year-round availability now standard through coordinated northern hemisphere (maine, michigan, pacific northwest) and southern hemisphere (chile, peru, argentina) production. wild blueberries deliver substantially more intense flavor than commercial varieties; the trade-off is smaller berry size and limited freshness window. blueberries are positioned as a superfood for their anthocyanin content.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Berries</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Blueberry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with characteristic blueberry aromatics; wild varieties more intense than commercial</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-August (US); year-round availability via…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, muffins, pancakes, +4 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/strawberry/" role="listitem"
+       data-slug="strawberry"
+       data-cat="berries"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="strawberry strawberry sweet with classic floral-fruity strawberry aromatics; tartness varies with variety and ripeness modern strawberry hybridized in france ~1750 (chilean + virginia species); commercial: california, florida, mexico soft, juicy, sometimes seedy bright red exterior, red interior fresh eating shortcake preserves smoothies salads balsamic pairings champagne accompaniment the garden strawberry is a hybrid that didn&#x27;t exist until ~1750, when french botanists crossed chilean strawberries (large but bland) with virginia strawberries (small but flavorful), producing the species we know today. modern commercial strawberries are bred primarily for shipping durability, large size, and visual appearance — at the cost of flavor intensity compared to wild or heirloom varieties. the california strawberry industry produces 90% of us strawberries year-round through a combination of climate, irrigation, and overlapping coastal growing zones. peak fresh-market quality occurs in spring through early summer; commercial winter strawberries are typically grown in florida or mexico and reach consumers with less developed flavor than peak-season california fruit. the classic balsamic-strawberry pairing exploits the fruit&#x27;s natural acid-sweet balance.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Berries</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Strawberry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet with classic floral-fruity strawberry aromatics; tartness varies with variety and ripeness</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">April-July (Northern Hemisphere); California…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, shortcake, preserves, +4 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/blackberry/" role="listitem"
+       data-slug="blackberry"
+       data-cat="berries"
+       data-significance="established"
+       data-sweet="med"
+       data-search="blackberry blackberry marionberry olallieberry sweet-tart with deep, complex berry flavor; richer and earthier than raspberry europe and north america; major commercial varieties developed in oregon dense, juicy, contains receptacle (the white core) deep blue-black fresh eating pies (classic), cobblers preserves wine savory pairings blackberries differ from raspberries structurally — they retain the white receptacle (the inner core) when picked, where raspberries become hollow. this makes blackberries firmer and more shipping-tolerant than raspberries, though they&#x27;re still relatively fragile. the marionberry, developed at oregon state university in 1956, is the most important commercial blackberry — a cross between chehalem and olallie blackberries that produces medium-large berries with intense flavor balanced between sweet and tart. marionberries are essentially synonymous with pacific northwest blackberry production and are the standard for premium blackberry pies and preserves. the trailing varieties (marion, boysenberry, olallieberry) are typically more flavorful than upright varieties (triple crown, apache) but require more intensive trellis management. wild blackberries in north america are typically invasive himalayan blackberries.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Berries</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Blackberry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with deep, complex berry flavor; richer and earthier than raspberry</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-September</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, pies (classic), cobblers, preserves, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/raspberry/" role="listitem"
+       data-slug="raspberry"
+       data-cat="berries"
+       data-significance="established"
+       data-sweet="med"
+       data-search="raspberry red raspberry black raspberry golden raspberry bright tart-sweet, intense raspberry aromatics, slight floral notes europe and north america (multiple native species); commercial: pacific northwest, california, mexico hollow, delicate, very fragile red (most common); also black, gold, purple fresh eating tarts preserves (especially seedless) raspberry sauces champagne pairings raspberries are among the most delicate commercial fruits — their hollow structure (formed when the receptacle separates during picking, unlike blackberries which retain the core) makes them prone to crushing, mold, and rapid quality degradation. a pint of raspberries that&#x27;s perfect at the farmers market may be unrecognizable 48 hours later. this delicacy makes raspberries one of the most expensive berries by weight and one of the most cost-effective home garden crops (a small raspberry patch produces dramatically more fruit than commercial purchasing would economically allow). beyond the standard red raspberry, black raspberries (rubus occidentalis, distinct from blackberries) offer more intense flavor; golden raspberries are sweeter and less acidic; purple varieties exist as natural crosses. the pacific northwest dominates us commercial production, with mexico providing year-round supply.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Berries</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Raspberry</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Bright tart-sweet, intense raspberry aromatics, slight floral notes</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-September; primary season July-August</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, tarts, preserves (especially seedless), +2 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="citrus">
+  <h2 class="cat-heading">
+    <span class="cat-label">Citrus</span>
+    <span class="cat-count">6 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/lemon/" role="listitem"
+       data-slug="lemon"
+       data-cat="citrus"
+       data-significance="foundational"
+       data-sweet="low"
+       data-search="lemon lemon eureka lemon lisbon lemon meyer lemon bright tart, classic citrus acid; minimal sweetness; floral aromatic oils in zest south/southeast asia originally; commercial: california, arizona, spain, italy, argentina juicy, segmented, thin skin variations bright yellow (or yellow-orange for meyer) culinary acid baking cocktails preserves meyer for desserts and tea lemons are an essential culinary fruit rather than a fresh-eating fruit. the acid content (citric acid, ~5-6% of fresh weight) is the highest among common fruits and drives most lemon use: as a flavor balance in cooking, as the acid in baking (lemon curd, lemon bars, lemon meringue), and as the source of fresh juice for cocktails (sour bar mix, classic gimlets, whiskey sours). the two dominant commercial lemons are eureka (the standard summer lemon, more elongated) and lisbon (the standard winter lemon, more round). meyer lemon is a distinct species — a chinese hybrid of lemon and mandarin or orange — that produces sweeter, less acidic fruit with thinner skin, prized for desserts and tea but unsuitable for cocktail acid replacement. california and arizona produce most us lemons; italy&#x27;s amalfi coast and sorrento produce premium lemons.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Lemon</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-1">●○○○○</span>
+      </div>
+      <p class="card-flavor">Bright tart, classic citrus acid; minimal sweetness; floral aromatic oils in zest</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round in commercial markets (peak winter)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">culinary acid, baking, cocktails, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/lime/" role="listitem"
+       data-slug="lime"
+       data-cat="citrus"
+       data-significance="foundational"
+       data-sweet="low"
+       data-search="lime lime persian lime tahiti lime key lime sharper and more aromatic than lemon; intense floral notes; less acidic body south/southeast asia originally; commercial: mexico, brazil, florida (key) juicier than lemon when in peak ripeness; smooth thin skin green (persian); pale yellow when fully ripe (key) cocktails (essential) mexican cuisine southeast asian cuisine key lime pie marinades guacamole limes split into two major commercial categories. persian limes (also called tahiti limes) are the standard supermarket lime — seedless, larger, and harvested green for shipping. key limes are smaller, seedier, more aromatic, and more difficult to commercially distribute — the &quot;key lime&quot; of key lime pie is mostly nostalgia; most commercial key lime pies in florida and elsewhere use persian lime juice or bottled juice. limes are essential in latin american, caribbean, and southeast asian cuisines — the cuisines built around lime as a primary culinary acid rather than european cuisines built around lemon. mexico is the world&#x27;s largest lime producer; recent mexican narco-violence has periodically disrupted supply chains and caused dramatic price spikes in us lime markets. lime&#x27;s aromatic terpenes are more volatile than lemon&#x27;s, meaning lime cocktails benefit from fresh juicing more than lemon ones do.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Lime</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-1">●○○○○</span>
+      </div>
+      <p class="card-flavor">Sharper and more aromatic than lemon; intense floral notes; less acidic body</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round (Persian); Key lime peak summer</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">cocktails (essential), Mexican cuisine, Southeast Asian cuisine, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/mandarin/" role="listitem"
+       data-slug="mandarin"
+       data-cat="citrus"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="mandarin (cuties / halos) mandarin clementine cuties halos tangerine sweet with low acidity; floral aromatics; approachable and snackable china and southeast asia (millennia); commercial clementines from algeria ~1902 easy zipper peel; segments separate cleanly bright orange to red-orange snacking (children&#x27;s favorite) lunch boxes salads holiday stocking tradition the mandarin category encompasses dozens of varieties commercially sold under marketing names like cuties, halos, sumos, clementines, and tangerines. all are derived from citrus reticulata, the parent species of most modern citrus. the american commercial mandarin market exploded in the 2000s with the cuties and halos brands (separate operations from competing california growers — sun pacific markets cuties; wonderful halos competes), establishing easy-peel mandarins as a children&#x27;s snack category. mandarins are sweeter and less acidic than oranges, with simpler flavor profiles, but their easy peel and small size made them the everyday eating citrus for households with children. the christmas stocking mandarin tradition predates commercial branding and reflects the fruit&#x27;s december peak availability historically.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Mandarin (Cuties / Halos)</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Sweet with low acidity; floral aromatics; approachable and snackable</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">November-April</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">snacking (children&#x27;s favorite), lunch boxes, salads, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/navel-orange/" role="listitem"
+       data-slug="navel-orange"
+       data-cat="citrus"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="navel orange navel orange washington navel sweet with balanced acidity; bright orange flavor, clean and approachable bahia, brazil (chance mutation ~1810); commercial development in california from 1873 easy to peel; segments separate cleanly; flesh tender bright orange fresh eating snacks lunch boxes winter salads citrus juicing (though not preferred — see below) the navel orange is the standard winter eating orange in the united states. discovered as a chance mutation in bahia, brazil around 1810 and brought to california in 1873 by eliza and luther tibbets, the variety transformed california citrus from a niche industry to a defining state agriculture sector. the navel&#x27;s defining feature is the secondary undeveloped fruit at the blossom end (the &quot;navel&quot;) and seedlessness. easy peeling, clean segmentation, and balanced sweet-acid profile make navels the standard fresh-eating orange. they are not preferred for juicing — navel juice develops bitterness within hours of pressing (the compound limonin oxidizes), while valencia oranges produce stable juice. the california navel season runs november through april; florida produces valencias and other juicing varieties on different schedules.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Navel orange</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet with balanced acidity; bright orange flavor, clean and approachable</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">November-April (Northern Hemisphere winter)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, snacks, lunch boxes, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/valencia-orange/" role="listitem"
+       data-slug="valencia-orange"
+       data-cat="citrus"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="valencia orange valencia valencia late sweet-tart with classic juicing-orange brightness; higher acid than navel california (developed ~1870 by william wolfskill, named for spanish region&#x27;s citrus tradition) firmer flesh than navel; harder to peel; thin skin bright orange, sometimes re-greening on tree juicing (industry standard) fresh eating marmalade summer snacks valencia is the world&#x27;s most important juicing orange and the summer-season counterpart to winter&#x27;s navel oranges. developed in california in the late 1800s and named for spain&#x27;s citrus region (which had no genetic role in its development), valencias became the global juicing industry standard because of their high juice content, balanced sweet-acid profile, and crucially their stable juice — valencia juice doesn&#x27;t develop the bitterness that limits navel juicing. florida&#x27;s massive citrus industry was historically built on valencia for juice (and continues to be, though devastated by citrus greening disease since 2005). valencias re-green on the tree (chlorophyll returns to ripe fruit) without affecting eating quality — a quirk that confuses consumers. the peel is thinner and more difficult than navel; eating-quality valencias are best when very fresh and very ripe.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Valencia orange</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with classic juicing-orange brightness; higher acid than Navel</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">March-October (long Southern Hemisphere season…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">juicing (industry standard), fresh eating, marmalade, +1 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/grapefruit/" role="listitem"
+       data-slug="grapefruit"
+       data-cat="citrus"
+       data-significance="established"
+       data-sweet="med"
+       data-search="grapefruit grapefruit ruby red pink grapefruit white grapefruit star ruby bitter-sweet-tart triad; signature grapefruit bitterness from naringin barbados (chance hybrid pomelo × sweet orange ~1750); commercial: florida, texas, california large segments; tough membrane; juicy flesh yellow skin; flesh pink to deep red (modern) or white (traditional) fresh eating with sugar (traditional) juicing salads greyhound cocktail breakfast fruit grapefruit is a relatively young hybrid — it didn&#x27;t exist before about 1750, when chance pollination in barbados crossed a pomelo and a sweet orange. the name comes from the grape-like clusters in which the fruit grows. the signature bitterness comes from naringin, a flavanone glycoside, and modern breeding has produced pink and red varieties (ruby red, star ruby) with reduced bitterness compared to traditional white grapefruit. texas ruby red grapefruit became the dominant us variety after the 1960s; florida and california produce significant volumes. grapefruit is well-known for medication interactions — compounds in the fruit affect cytochrome p450 enzymes and can dangerously alter drug metabolism for statins, blood thinners, and many other prescriptions. this is a real clinical concern, not a folklore claim; patients on affected medications must avoid grapefruit entirely.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Citrus</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Grapefruit</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Bitter-sweet-tart triad; signature grapefruit bitterness from naringin</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">December-May</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating with sugar (traditional), juicing, salads, +2 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="tropical-fruits">
+  <h2 class="cat-heading">
+    <span class="cat-label">Tropical fruits</span>
+    <span class="cat-count">5 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/banana/" role="listitem"
+       data-slug="banana"
+       data-cat="tropical-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="banana cavendish banana banana sweet, mild, classic banana aromatics; mealy when overripe southeast asia originally; commercial: ecuador, philippines, india, costa rica, guatemala creamy, soft, dense; firmer when underripe yellow when ripe; green when unripe; brown-spotted when ripening further fresh eating smoothies banana bread lunchboxes ice cream savory african and caribbean dishes the cavendish banana is the most consumed fruit in the united states and one of the most consumed globally. essentially 100% of internationally traded bananas are the cavendish cultivar — a clonally propagated variety that has dominated since the 1950s after panama disease (fusarium wilt) destroyed the previous standard variety, gros michel. the cavendish itself is now under existential threat from tropical race 4 of the same fungus, with no current commercial-scale resistant alternative available. the global banana trade is a remarkable monoculture: billions of pounds of genetically identical fruit produced in tropical regions and shipped to temperate markets, ripened in controlled atmosphere rooms with ethylene gas. this system is efficient and consistent but precarious. the diversity of bananas outside the commercial trade is enormous: red bananas, finger bananas, plantains (for cooking), cuban bananas, all distinct varieties most american consumers never encounter.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Tropical fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Banana</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet, mild, classic banana aromatics; mealy when overripe</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round (no seasonality)</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, smoothies, banana bread, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/mango/" role="listitem"
+       data-slug="mango"
+       data-cat="tropical-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="mango mango alphonso ataulfo tommy atkins kent keitt intensely sweet, complex tropical aromatics; varies dramatically by variety from honeyed to floral to spicy south asia (india, burma) — cultivated 4,000+ years; commercial: india, mexico, brazil, pakistan, thailand soft, juicy, sometimes fibrous depending on variety yellow-green-red exterior; deep yellow-orange flesh fresh eating lassi chutney salsa southeast asian dishes smoothies mangoes are the world&#x27;s most consumed tropical fruit and the national fruit of india and several other countries. india produces approximately half of all mangoes globally, with the alphonso (hapus) variety — considered by many the best fresh-eating mango in the world — being a major indian export. the mango variety landscape is dramatic: mexican-grown ataulfo (honey/champagne) mangoes have melting, smooth flesh and intense honeyed flavor; tommy atkins (the dominant us supermarket variety) is durable for shipping but flavor-inferior to specialty varieties; kent and keitt are larger, sweeter mangoes that ship well. alphonso mangoes from india have a brief seasonal availability and are flown in fresh; they sell at significant premium to mexican mangoes. underripe mangoes are firm and starchy; properly ripe mangoes give to gentle pressure and develop full sweetness only at full ripeness.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Tropical fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Mango</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Intensely sweet, complex tropical aromatics; varies dramatically by variety from honeyed to floral to spicy</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Mexican mangoes peak March-September; Indian…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, lassi, chutney, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/pineapple/" role="listitem"
+       data-slug="pineapple"
+       data-cat="tropical-fruits"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="pineapple pineapple golden pineapple sugarloaf pineapple sweet-tart, intensely tropical, sometimes acidic; bromelain enzyme gives slight tingling sensation south america (brazil/paraguay); commercial: costa rica (largest exporter), philippines, thailand fibrous, juicy, dense flesh yellow flesh; brown-green exterior with spiny crown fresh eating tropical fruit salads grilling pizza (polarizing) piña colada hawaiian dishes pineapples are bromeliads — the only commercially significant fruit in the bromeliad family — and grow on the ground from a low-growing rosette plant, not on trees as many people imagine. each pineapple plant produces one fruit, making pineapples relatively expensive to commercially produce compared to tree fruits. costa rica became the world&#x27;s dominant pineapple exporter starting in the 1980s, with del monte&#x27;s md-2 (golden) pineapple variety transforming the market through superior consistency, sweetness, and lower acidity than traditional smooth cayenne. md-2 dominates today&#x27;s commercial market. pineapples do not continue ripening after harvest — unlike bananas or mangoes, the pineapple&#x27;s sweetness at harvest is what you get. hawaii&#x27;s pineapple industry collapsed in the 1990s-2000s as production shifted to latin america with lower labor costs. the bromelain enzyme in pineapple breaks down protein, which is why fresh pineapple prevents jell-o from setting.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Tropical fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Pineapple</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart, intensely tropical, sometimes acidic; bromelain enzyme gives slight tingling sensation</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round commercial; peak quality March-July</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, tropical fruit salads, grilling, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/kiwifruit/" role="listitem"
+       data-slug="kiwifruit"
+       data-cat="tropical-fruits"
+       data-significance="established"
+       data-sweet="med"
+       data-search="kiwifruit kiwi kiwifruit chinese gooseberry (historical) gold kiwi green kiwi sweet-tart with bright tropical flavor; classic green kiwi has more acid, gold variety is sweeter china (native); commercial: new zealand, italy, chile, greece, france soft, juicy, contains tiny edible black seeds brown fuzzy exterior; bright green or golden interior fresh eating fruit salads garnish smoothies marinades (actinidin enzyme) the kiwifruit was a marketing triumph of the 20th century. native to china and known there as yang tao for centuries, the fruit was imported to new zealand in 1904 and commercially developed there starting in the 1930s. new zealand growers renamed it the &quot;chinese gooseberry&quot; (initially), then &quot;kiwifruit&quot; (1959, named for new zealand&#x27;s flightless bird) when cold war politics made the chinese association commercially difficult. the renaming and marketing campaign succeeded — the kiwifruit became a new zealand brand and global commercial product. zespri is now the dominant new zealand kiwifruit marketing cooperative; gold kiwifruit (actinidia chinensis, distinct species from green actinidia deliciosa) was introduced in the 1990s as a premium variety with smoother skin and sweeter flavor. the actinidin enzyme in kiwi breaks down protein (similar to bromelain in pineapple) and prevents gelatin desserts from setting.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Tropical fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Kiwifruit</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with bright tropical flavor; classic green kiwi has more acid, gold variety is sweeter</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">October-May (combining Northern and Southern…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, fruit salads, garnish, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/papaya/" role="listitem"
+       data-slug="papaya"
+       data-cat="tropical-fruits"
+       data-significance="established"
+       data-sweet="high"
+       data-search="papaya papaya maradol papaya hawaiian papaya sweet, soft, musky tropical aromatics that polarize consumers; some find off-putting, others love central america; commercial: mexico, brazil, india, indonesia, hawaii soft, almost custardy when ripe; firm when underripe orange-pink flesh; yellow-green skin fresh eating with lime (essential) tropical smoothies papaya salad (southeast asia) marinades (papain enzyme) papaya is one of the most polarizing fruits in international commerce. the musky aromatic compounds in ripe papaya — partly due to volatile thiols similar to those in some cheeses — produce strong positive or negative reactions from different consumers, with limited middle ground. lime juice transforms papaya consumption: a squeeze of lime mutes the musky notes and brings the sweet, melon-like underlying flavor forward. the two dominant commercial papayas are maradol (mexican, large fruit, deep red-orange flesh) and hawaiian/solo (smaller, pear-shaped, traditionally yellow-orange flesh — though most hawaiian papayas are now genetically modified to resist ringspot virus, a controversial topic). papain enzyme in green papaya breaks down protein and is used commercially in meat tenderizer. green (unripe) papaya is eaten as a vegetable in southeast asian cuisines, distinct from ripe papaya as a fruit.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Tropical fruits</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Papaya</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet, soft, musky tropical aromatics that polarize consumers; some find off-putting, others love</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round commercial; peak quality varies by…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating with lime (essential), tropical smoothies, papaya salad (Southeast Asia), +1 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="melons">
+  <h2 class="cat-heading">
+    <span class="cat-label">Melons</span>
+    <span class="cat-count">3 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/watermelon/" role="listitem"
+       data-slug="watermelon"
+       data-cat="melons"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="watermelon watermelon seedless watermelon sugar baby crimson sweet sweet, refreshing, high water content; mild flavor with summer melon character africa (native, ancient cultivation); commercial: usa, china, iran, turkey crisp, juicy, hydrating red or yellow flesh; dark or striped green rind fresh eating summer barbecues watermelon-feta salad agua fresca watermelon-mint coolers watermelon is essentially the platonic summer fruit — high water content (about 92%), refreshing sweetness, large slice format that suits outdoor eating. modern commercial watermelons are predominantly seedless (triploid) varieties developed through interbreeding diploid and tetraploid plants, producing fruit without viable seeds. this was a significant breeding achievement of the late 20th century and now dominates the supermarket category. heirloom seeded watermelons retain followers for typically more concentrated flavor and varietal diversity (sugar baby for small icebox sizes, charleston gray for traditional southern production, moon and stars for visual interest). mini watermelons sized for two-person households became significant in the 2000s. the classic watermelon-feta-mint salad exploits the contrast between the sweet melon, salty cheese, and herbal brightness — a structural pairing developed in mediterranean cuisine.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Melons</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Watermelon</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet, refreshing, high water content; mild flavor with summer melon character</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-September</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, summer barbecues, watermelon-feta salad, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/cantaloupe/" role="listitem"
+       data-slug="cantaloupe"
+       data-cat="melons"
+       data-significance="established"
+       data-sweet="high"
+       data-search="cantaloupe cantaloupe muskmelon rockmelon sweet, musky, tropical aromatics; intensity varies dramatically with ripeness persia and northern india (origin); commercial: california, arizona, mexico, honduras soft, juicy, creamy when ripe orange flesh; tan-netted rind fresh eating fruit salads prosciutto pairing yogurt accompaniment breakfast the cantaloupe terminology is confusing: most fruit sold as cantaloupe in north american supermarkets is technically a muskmelon (cucumis melo var. reticulatus), distinct from true european cantaloupe (cucumis melo var. cantalupensis, with smoother skin). for practical consumer purposes, this distinction is mostly academic — most consumers and retailers use &quot;cantaloupe&quot; for any netted-rind orange-fleshed melon. ripeness assessment is the critical cantaloupe skill: the stem end should yield to gentle pressure, the fruit should smell musky-fragrant at the stem, and the rind should have a golden-tan netted appearance under the netting. underripe cantaloupes never develop full flavor regardless of subsequent ripening time. the classic cantaloupe-prosciutto pairing is a structural italian antipasto: sweet melon plus salty cured pork plus contrasting textures.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Melons</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Cantaloupe</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet, musky, tropical aromatics; intensity varies dramatically with ripeness</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-September</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, fruit salads, prosciutto pairing, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/honeydew/" role="listitem"
+       data-slug="honeydew"
+       data-cat="melons"
+       data-significance="established"
+       data-sweet="high"
+       data-search="honeydew melon honeydew honeydew melon white-fleshed melon mild sweetness, less aromatic than cantaloupe; subtle floral honey-like notes persia (origin); commercial: california, arizona, mexico, honduras, spain crisp when fresh, soft when fully ripe pale green flesh; smooth pale yellow-green rind fresh eating fruit salads summer fruit plates delicate desserts honeydew melons are the inodorus melons — latin for &quot;without smell&quot; — distinguishing them from the muskmelons whose distinctive aromatics define cantaloupe. honeydew flavor is milder and less complex than cantaloupe; the sweetness is honey-like rather than the funky-floral aromatic character of muskmelon. ripeness is harder to assess than cantaloupe because honeydews lack the fragrance cue — the rind should be creamy yellow rather than green-white, and the stem end should yield slightly to pressure. honeydews don&#x27;t have the netted rind of cantaloupes. galia melons (developed in israel in 1973) are a hybrid between honeydew and muskmelon traits, with green flesh like honeydew but the aromatic intensity closer to cantaloupe. most commercial honeydew production happens in california&#x27;s san joaquin valley and parts of mexico and central america.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Melons</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Honeydew melon</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Mild sweetness, less aromatic than cantaloupe; subtle floral honey-like notes</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-October</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, fruit salads, summer fruit plates, +1 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="grapes-and-vine">
+  <h2 class="cat-heading">
+    <span class="cat-label">Grapes & vine</span>
+    <span class="cat-count">1 variety</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/table-grape/" role="listitem"
+       data-slug="table-grape"
+       data-cat="grapes-and-vine"
+       data-significance="foundational"
+       data-sweet="high"
+       data-search="table grape table grape thompson seedless flame seedless red globe cotton candy grape sweet with mild acidity; varies from neutral (thompson) to floral (cotton candy) to musky (concord) caucasus and eastern mediterranean (origin); commercial: california, chile, peru, italy, spain crisp, juicy, contains slight skin tannin green, red, black, depending on variety fresh eating snacks fruit plates salads cheese boards table grapes are distinct from wine grapes — bred for eating qualities (size, texture, sweetness, low acidity) rather than the high acid and tannin profiles needed for wine. thompson seedless is the dominant us table grape variety, accounting for the bulk of california production and the standard green grape in supermarkets worldwide. red globe is the major red table grape; flame seedless is another red. the cotton candy grape — developed by ifg (international fruit genetics) in california and released around 2011 — is a striking modern hybrid that genuinely tastes like cotton candy (a function of specific furaneol and ester compounds), reflecting the marketing-driven direction of modern fruit breeding. concord grapes (vitis labrusca, not vinifera) are the slip-skin grape used for welch&#x27;s grape juice and grape jelly; these have a distinct musky-foxy flavor that defines &quot;grape&quot; flavor in american confectionery and beverages.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Grapes & vine</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Table grape</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-4">●●●●○</span>
+      </div>
+      <p class="card-flavor">Sweet with mild acidity; varies from neutral (Thompson) to floral (Cotton Candy) to musky (Concord)</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">May-November (combining Northern and Southern…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, snacks, fruit plates, +2 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="figs-and-pomes-exotic">
+  <h2 class="cat-heading">
+    <span class="cat-label">Figs & exotic</span>
+    <span class="cat-count">3 varieties</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/date/" role="listitem"
+       data-slug="date"
+       data-cat="figs-and-pomes-exotic"
+       data-significance="established"
+       data-sweet="high"
+       data-search="date medjool date deglet noor khadrawy barhi intensely sweet, caramel, toffee, honey notes; varies by variety from delicate (deglet noor) to honey-bomb (medjool) middle east and north africa (origin); commercial: egypt (#1 by volume), iran, saudi arabia, algeria, california coachella valley chewy, sometimes sticky; soft when fully ripe amber to deep brown to nearly black fresh eating middle eastern desserts energy snacks stuffed dates (with cheese, nuts) natural sweetener in baking dates are technically a drupe (single-seed fruit, structurally similar to peaches or cherries) but consumed in a unique state — fresh dates are available briefly in early fall, but most dates worldwide are consumed at the rutab or tamr stage where they&#x27;ve partially or fully dried on the tree. medjool dates are the premium variety — large, soft, and intensely sweet — and dominate the us specialty market. deglet noor is the more standard variety, drier, smaller, and more affordable. california&#x27;s coachella valley produces most us dates, primarily medjool, with the region&#x27;s hot desert climate matching the date palm&#x27;s native conditions. dates are extraordinarily sugar-dense (often 60-70% sugar by weight) making them powerful natural sweeteners. stuffed dates with goat cheese and pistachios are a canonical mediterranean-middle eastern appetizer.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Figs & exotic</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Date</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Intensely sweet, caramel, toffee, honey notes; varies by variety from delicate (Deglet Noor) to honey-bomb…</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Fresh dates September-December (mostly available…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, Middle Eastern desserts, energy snacks, +2 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/fig/" role="listitem"
+       data-slug="fig"
+       data-cat="figs-and-pomes-exotic"
+       data-significance="established"
+       data-sweet="high"
+       data-search="fig fig black mission brown turkey calimyrna kadota intensely sweet, honeyed, complex; jammy texture with crunchy seeds western asia / mediterranean (origin); commercial: turkey (#1), egypt, algeria, iran, california soft, jammy, with hundreds of tiny edible seeds black/purple (mission), brown (turkey), green (calimyrna) fresh eating cheese boards (essential with blue cheese, goat cheese) fig jam savory salads prosciutto pairing honey roasting figs are among the oldest cultivated fruits, with archaeological evidence of cultivation dating back 11,000+ years. they&#x27;re not technically fruits in the strict botanical sense — a fig is a syconium, an inverted flower structure where the actual flowers (and resulting tiny &quot;seeds,&quot; which are actually the true fruits) bloom inside. most fig varieties require fig wasps for pollination, though many commercial varieties (brown turkey, black mission) are parthenocarpic and produce edible fruit without pollination. the flavor of a ripe tree-fresh fig is dramatic: intense sweetness (often 18-23 brix, exceeding most other fruits), complex floral aromatics, jammy texture. figs are extremely perishable — they ripen on the tree, don&#x27;t ripen meaningfully after picking, and bruise easily — making them one of the most argument-for-farmers-markets fruits. the fig-prosciutto-cheese combination is one of the canonical mediterranean food triads.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Figs & exotic</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Fig</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-5">●●●●●</span>
+      </div>
+      <p class="card-flavor">Intensely sweet, honeyed, complex; jammy texture with crunchy seeds</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">June-October (two crops per year possible — breba…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, cheese boards (essential with blue cheese, goat cheese), fig jam, +3 more</span></div>
+      </div>
+    </a>
+    <a class="entry-card variety-card" href="/varieties/pomegranate/" role="listitem"
+       data-slug="pomegranate"
+       data-cat="figs-and-pomes-exotic"
+       data-significance="established"
+       data-sweet="med"
+       data-search="pomegranate pomegranate wonderful pomegranate sweet-tart with tannic edge; intense red-fruit aromatics; juicy bursts from arils persia / middle east (origin, ancient cultivation); commercial: california, spain, turkey, iran hundreds of crunchy seed-pulp arils; tough leathery rind bright red arils; red-pink rind fresh arils on salads, yogurt, desserts pomegranate juice (pom wonderful) middle eastern cuisine molasses winter cocktails pomegranates are one of the most ancient cultivated fruits, with cultivation dating back 4,000+ years across the middle east and mediterranean. the fruit&#x27;s symbolic significance across religions, cultures, and mythologies is unmatched among fruits — referenced in the hebrew bible, greek mythology (persephone&#x27;s pomegranate seeds), quranic literature, and buddhist iconography. pom wonderful and other modern pomegranate juice brands transformed american pomegranate consumption from a seasonal specialty into a year-round juice category through the 2000s, supported by aggressive marketing of antioxidant health claims. most us pomegranate production happens in california&#x27;s central valley, with the wonderful variety dominating. removing arils from pomegranates is famously messy — the conventional advice is to score the rind, submerge the fruit in water, and break apart the sections underwater so juice doesn&#x27;t splatter.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Figs & exotic</span>
+        <span class="dot">·</span>
+        <span class="sig-established">Established</span>
+      </div>
+      <h3 class="card-name">Pomegranate</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-3">●●●○○</span>
+      </div>
+      <p class="card-flavor">Sweet-tart with tannic edge; intense red-fruit aromatics; juicy bursts from arils</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">September-February</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh arils on salads, yogurt, desserts, pomegranate juice (POM Wonderful), Middle Eastern cuisine, +2 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat-section" data-cat="avocado">
+  <h2 class="cat-heading">
+    <span class="cat-label">Avocado</span>
+    <span class="cat-count">1 variety</span>
+  </h2>
+  <div class="card-grid">
+    <a class="entry-card variety-card" href="/varieties/avocado/" role="listitem"
+       data-slug="avocado"
+       data-cat="avocado"
+       data-significance="foundational"
+       data-sweet="low"
+       data-search="avocado hass avocado fuerte avocado bacon avocado mild, buttery, slightly nutty; not sweet; rich umami undertones central america / mexico (origin); commercial: mexico (#1, half of global supply), peru, dominican republic, california creamy, buttery, oil-rich (15-30% fat by weight) dark green to nearly black skin (hass when ripe); pale green to yellow flesh fresh eating guacamole toast salads sushi sandwiches savory smoothies the avocado occupies an unusual position in this encyclopedia — a culinary-savory fruit included here despite being eaten and used as a vegetable. botanically a single-seeded berry (the technical fruit category), avocados contain 15-30% oil by weight, making them dramatically higher in fat content than other fruits and explaining their satiating, mouth-filling quality. the hass avocado (developed by rudolph hass in california in the 1920s, patented 1935) dominates global commercial production — virtually all avocados sold in us supermarkets are hass or hass derivatives. the transformation of avocado into a mainstream american food happened rapidly between 1995-2015, driven by lifting of mexican import restrictions (1997), super bowl marketing campaigns, and millennial-era food trends (avocado toast). mexican avocado production now dwarfs all other sources and supplies the bulk of us consumption. the narco-violence around michoacán&#x27;s avocado industry is a real concern that periodically affects supply.">
+      <div class="card-eyebrow">
+        <span class="cat-pill">Avocado</span>
+        <span class="dot">·</span>
+        <span class="sig-foundational">Foundational</span>
+      </div>
+      <h3 class="card-name">Avocado</h3>
+      <div class="sweetness-line">
+        <span class="sweetness-label">Sweetness</span>
+        <span class="sweetness-dots sweetness-1">●○○○○</span>
+      </div>
+      <p class="card-flavor">Mild, buttery, slightly nutty; not sweet; rich umami undertones</p>
+      <div class="card-meta">
+        <div class="card-meta-row"><span class="card-meta-label">Peak</span><span class="card-meta-val">Year-round commercial; California Hass peak…</span></div>
+        <div class="card-meta-row"><span class="card-meta-label">Uses</span><span class="card-meta-val">fresh eating, guacamole, toast, +4 more</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+</div>
+
+<div id="emptyState" class="empty-state" style="display: none;">
+  <div class="empty-state-eyebrow">No matches</div>
+  <h3>Try adjusting the filters</h3>
+  <p>None of the 37 varieties match your current filters.</p>
+  <button class="action-btn action-btn-secondary" onclick="document.getElementById('clearFilters').click()">Clear all filters</button>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner footer-min">
+    <div class="footer-brand">
+      <span class="footer-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-1.5-2.5-4.5-3-6.5-1.5C3 8.5 3 12.5 5 16c1.6 2.8 3.8 4.5 5.5 4.5.6 0 1-.2 1.5-.5.5.3.9.5 1.5.5 1.7 0 3.9-1.7 5.5-4.5 2-3.5 2-7.5-.5-9.5C16.5 5 13.5 5.5 12 8Z"/><path d="M12 8c0-2.5 1.5-4 3-5"/></svg></span>
+      <span class="brand-name">Freshie <em>Fruit</em></span>
+    </div>
+    <p class="footer-tagline">Fruit reference, kept fresh.</p>
+    <p class="footer-fam-label">The Freshie family &middot; <a href="https://freshie.food" style="color:var(--accent-deep);text-transform:none;letter-spacing:.01em">freshie.food</a></p>
+    <nav class="footer-fam" aria-label="The Freshie family">
+      <a href="https://freshiebeer.com">Beer</a>
+      <a href="https://freshiecoffee.com">Coffee</a>
+      <a href="https://freshiewine.com">Wine</a>
+      <a href="https://freshietea.com">Tea</a>
+      <a href="https://freshiecheese.com">Cheese</a>
+      <a href="https://freshiemeat.com">Meat</a>
+      <span class="here">Fruit</span>
+      <a href="https://freshieveggie.com">Veggie</a>
+      <a href="https://freshieferment.com">Ferment</a>
+      <a href="https://freshiemushroom.com">Mushroom</a>
+      <a href="https://freshieoliveoil.com">Olive&nbsp;Oil</a>
+      <a href="https://freshiechocolate.com">Chocolate</a>
+    </nav>
+    <p class="footer-acct"><a href="/ask/">Ask Freshie</a><span class="sep">&middot;</span><a href="#" data-fs-signin>Sign in</a><span class="sep">&middot;</span><a href="/shelf/">My shelf</a><span class="sep">&middot;</span><a href="/profile/">Flavor profile</a></p>
+    <p class="footer-legal">&copy; 2026 Veryation &middot; FRESHIE&trade; is a trademark of Veryation &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/affiliates/">Affiliate disclosure</a> &middot; <a href="/cdn-cgi/l/email-protection#7119141d1d1e31071403081005181e1f5f121e1c"><span class="__cf_email__" data-cfemail="94fcf1f8f8fbd4e2f1e6edf5e0fdfbfabaf7fbf9">[email&#160;protected]</span></a></p>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/js/varieties-directory.js?v=1" defer></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('/sw.js').catch(function() {});
+  });
+}
+</script>
+<script>(function(){var fb=document.getElementById('filterBar'),ft=document.getElementById('filterToggle');if(ft&&fb){ft.addEventListener('click',function(){var o=fb.classList.toggle('filters-open');ft.setAttribute('aria-expanded',o?'true':'false');});}})();</script>
+<style>#i18n-pick{position:fixed;left:14px;bottom:14px;z-index:9997;font:600 12px/1 system-ui,-apple-system,Segoe UI,sans-serif}#i18n-pick>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;background:rgba(24,24,22,.72);color:#fff;padding:7px 11px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,.22);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}#i18n-pick>summary::-webkit-details-marker{display:none}#i18n-pick>summary svg{width:14px;height:14px;opacity:.9}#i18n-pick>summary .chev{width:9px;height:9px;opacity:.7;transition:transform .15s}#i18n-pick[open]>summary{background:rgba(24,24,22,.92)}#i18n-pick[open]>summary .chev{transform:rotate(180deg)}#i18n-pick .i18n-menu{position:absolute;left:0;bottom:calc(100% + 8px);background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:6px;display:grid;grid-template-columns:1fr 1fr;gap:2px;min-width:210px}#i18n-pick .i18n-menu a{color:#222;text-decoration:none;padding:8px 11px;border-radius:7px;font-weight:500;font-size:12.5px;white-space:nowrap}#i18n-pick .i18n-menu a.on{background:#efeadf;font-weight:700}#i18n-pick .i18n-menu a:hover{background:#f4f1ea}</style><details id="i18n-pick"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="i18n-menu"><a class="on" href="/varieties/">English</a><a href="/es/varieties/">Español</a><a href="/de/varieties/">Deutsch</a><a href="/fr/varieties/">Français</a><a href="/it/varieties/">Italiano</a><a href="/pt/varieties/">Português</a><a href="/ja/varieties/">日本語</a><a href="/zh/varieties/">中文</a></div></details>
+<script src="/vy-install.js?v=1" defer></script><div id="vy-tools-fab" data-v="3"><a href="/scan/" class="vy-fab-b vy-fab-scan" aria-label="Scan with Freshie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Scan</span></a><a href="/ask/" class="vy-fab-b vy-fab-ask" aria-label="Ask Freshie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.1-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg><span>Ask&nbsp;Freshie</span></a></div><style>#vy-tools-fab{position:fixed;right:14px;bottom:14px;z-index:9998;display:flex;flex-direction:column;gap:10px;align-items:flex-end;font-family:Inter,system-ui,-apple-system,sans-serif}#vy-tools-fab .vy-fab-b{display:inline-flex;align-items:center;gap:8px;color:#fbf6e8;font-size:13.5px;font-weight:600;padding:10px 15px;border-radius:24px;text-decoration:none;box-shadow:0 3px 12px rgba(20,20,10,.28);border:1px solid rgba(255,255,255,.14);transition:transform .12s,filter .12s}#vy-tools-fab .vy-fab-scan{background:#8a6d2f}#vy-tools-fab .vy-fab-ask{background:#6f561f}#vy-tools-fab .vy-fab-b:hover{transform:translateY(-1px);filter:brightness(1.09)}#vy-tools-fab .vy-fab-b svg{width:18px;height:18px;flex-shrink:0}@media(max-width:560px){#vy-tools-fab{right:11px;bottom:11px;gap:9px}#vy-tools-fab .vy-fab-b span{display:none}#vy-tools-fab .vy-fab-b{padding:12px;border-radius:50%}#vy-tools-fab .vy-fab-b svg{width:20px;height:20px}}</style><style id="fab-label-fix">@media(max-width:560px){#vy-tools-fab .vy-fab-b:not(.vy-fab-scan){padding:10px 15px!important;border-radius:22px!important;width:auto!important;height:auto!important}#vy-tools-fab .vy-fab-b:not(.vy-fab-scan) span{display:inline!important}}</style><script src="/account.js?v=9" defer></script>
+<script src="/assets/freshie-parity.js?v=9" defer></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d5df14bf0cfa41',t:'MTc5Nzg0NTQ2MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d5df14bf0cfa41',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4367d3e4ac9d4cfba60048fbf99c84b7","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "data" / "fruits.json"
+OUT = ROOT / "data" / "fruits.jsonl"
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 NA = None
 
@@ -592,28 +592,10 @@ def main():
     fruits = [complete_record(item) for item in FRUITS]
     fruits.extend(complete_record(expand_more(row)) for row in MORE)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "schemaVersion": "1.0",
-        "generatedAt": NOW,
-        "fieldGroups": [
-            "basicInformation",
-            "physicalCharacteristics",
-            "nutritionalInformation",
-            "healthInformation",
-            "fruitVarieties",
-            "growingAndCultivation",
-            "storageAndConsumption",
-            "culinaryUses",
-            "geographicInformation",
-            "multilingualInformation",
-            "historyAndInterestingFacts",
-            "seoInformation",
-            "dataManagement",
-            "advancedWebsiteFeatures",
-        ],
-        "fruits": fruits,
-    }
-    OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT.write_text(
+        "".join(json.dumps(fruit, ensure_ascii=False) + "\n" for fruit in fruits),
+        encoding="utf-8",
+    )
     print(f"Wrote {len(fruits)} fruits to {OUT}")
 
 

@@ -1,0 +1,2002 @@
+[
+  {
+    "site": "FruitsDex",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://fruitsdex.com/fruits/cempedak",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/cempedak"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://fruitsdex.com/fruits/sapodilla",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/sapodilla"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Palmyra palm fruit",
+    "slug": "ice-apple",
+    "url": "https://fruitsdex.com/fruits/ice-apple",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/ice-apple"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Screwpine",
+    "slug": "pandanus",
+    "url": "https://fruitsdex.com/fruits/pandanus",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/pandanus"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://fruitsdex.com/fruits/durian",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/durian"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Snake fruit",
+    "slug": "snake-fruit",
+    "url": "https://fruitsdex.com/fruits/snake-fruit",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/snake-fruit"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Snake fruit",
+    "slug": "salak",
+    "url": "https://fruitsdex.com/fruits/salak",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/salak"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://fruitsdex.com/fruits/longan",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/longan"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra",
+    "url": "https://fruitsdex.com/fruits/palmyra",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/palmyra"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra-palm",
+    "url": "https://fruitsdex.com/fruits/palmyra-palm",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/palmyra-palm"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://fruitsdex.com/fruits/screwpine",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/screwpine"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://fruitsdex.com/fruits/mangosteen",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/mangosteen"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupua\u00e7u",
+    "url": "https://fruitsdex.com/fruits/cupua\u00e7u",
+    "status": "UnicodeEncodeError",
+    "final": "https://fruitsdex.com/fruits/cupua\u00e7u"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://fruitsdex.com/fruits/soursop",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/soursop"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://fruitsdex.com/fruits/giant-granadilla",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/giant-granadilla"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Gac fruit",
+    "slug": "gac-fruit",
+    "url": "https://fruitsdex.com/fruits/gac-fruit",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/gac-fruit"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Giant granadilla",
+    "slug": "granadilla",
+    "url": "https://fruitsdex.com/fruits/granadilla",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/granadilla"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://fruitsdex.com/fruits/tamarillo",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/tamarillo"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://fruitsdex.com/fruits/dragon-fruit",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/dragon-fruit"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://fruitsdex.com/fruits/star-apple",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/star-apple"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://fruitsdex.com/fruits/jackfruit",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/jackfruit"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Egg fruit",
+    "slug": "canistel",
+    "url": "https://fruitsdex.com/fruits/canistel",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/canistel"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://fruitsdex.com/fruits/cupuacu",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/cupuacu"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Egg fruit",
+    "slug": "egg-fruit",
+    "url": "https://fruitsdex.com/fruits/egg-fruit",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/egg-fruit"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Gac fruit",
+    "slug": "gac",
+    "url": "https://fruitsdex.com/fruits/gac",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/gac"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://fruitsdex.com/fruits/custard-apple",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/custard-apple"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Star apple",
+    "slug": "caimito",
+    "url": "https://fruitsdex.com/fruits/caimito",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/caimito"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://fruitsdex.com/fruits/rambutan",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/rambutan"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Wild banana",
+    "slug": "wild-banana",
+    "url": "https://fruitsdex.com/fruits/wild-banana",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/wild-banana"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://fruitsdex.com/fruits/guava",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/guava"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://fruitsdex.com/fruits/kwai-muk",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/kwai-muk"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://fruitsdex.com/fruits/papaya",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/papaya"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://fruitsdex.com/fruits/strawberry",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/strawberry"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://fruitsdex.com/fruits/pomegranate",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/pomegranate"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://fruitsdex.com/fruits/coconut",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/coconut"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://fruitsdex.com/fruits/banana",
+    "status": 200,
+    "final": "https://fruitsdex.com/fruits/banana"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Pink coconut",
+    "slug": "pink-coconut",
+    "url": "https://fruitsdex.com/fruits/pink-coconut",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/pink-coconut"
+  },
+  {
+    "site": "FruitsDex",
+    "fruit": "Kwai muk",
+    "slug": "artocarpus-hypargyreus",
+    "url": "https://fruitsdex.com/fruits/artocarpus-hypargyreus",
+    "status": 404,
+    "final": "https://fruitsdex.com/fruits/artocarpus-hypargyreus"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra-palm",
+    "url": "https://www.taamiberry.com/fruit/palmyra-palm",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/palmyra-palm"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://www.taamiberry.com/fruit/cempedak",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/cempedak"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://www.taamiberry.com/fruit/longan",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/longan"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Snake fruit",
+    "slug": "snake-fruit",
+    "url": "https://www.taamiberry.com/fruit/snake-fruit",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/snake-fruit"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://www.taamiberry.com/fruit/screwpine",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/screwpine"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://www.taamiberry.com/fruit/sapodilla",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/sapodilla"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://www.taamiberry.com/fruit/dragon-fruit",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/dragon-fruit"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://www.taamiberry.com/fruit/soursop",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/soursop"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://www.taamiberry.com/fruit/tamarillo",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/tamarillo"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://www.taamiberry.com/fruit/durian",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/durian"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://www.taamiberry.com/fruit/star-apple",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/star-apple"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://www.taamiberry.com/fruit/cupuacu",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/cupuacu"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://www.taamiberry.com/fruit/giant-granadilla",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/giant-granadilla"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://www.taamiberry.com/fruit/rambutan",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/rambutan"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://www.taamiberry.com/fruit/custard-apple",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/custard-apple"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://www.taamiberry.com/fruit/mangosteen",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/mangosteen"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://www.taamiberry.com/fruit/guava",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/guava"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://fruitlore.com/fruits/durian/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/durian/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://fruitlore.com/fruits/mangosteen/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/mangosteen/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://fruitlore.com/fruits/longan/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/longan/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://fruitlore.com/fruits/sapodilla/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/sapodilla/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://fruitlore.com/fruits/cempedak/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/cempedak/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://www.taamiberry.com/fruit/papaya",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/papaya"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra",
+    "url": "https://fruitlore.com/fruits/palmyra/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/palmyra/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Screwpine",
+    "slug": "pandanus",
+    "url": "https://fruitlore.com/fruits/pandanus/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/pandanus/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Snake fruit",
+    "slug": "salak",
+    "url": "https://fruitlore.com/fruits/salak/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/salak/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://www.taamiberry.com/fruit/pomegranate",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/pomegranate"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://fruitlore.com/fruits/dragon-fruit/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/dragon-fruit/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://www.taamiberry.com/fruit/strawberry",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/strawberry"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://www.taamiberry.com/fruit/banana",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/banana"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://fruitlore.com/fruits/tamarillo/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/tamarillo/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://fruitlore.com/fruits/soursop/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/soursop/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Giant granadilla",
+    "slug": "granadilla",
+    "url": "https://fruitlore.com/fruits/granadilla/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/granadilla/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://fruitlore.com/fruits/jackfruit/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/jackfruit/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://fruitlore.com/fruits/cupuacu/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/cupuacu/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://fruitlore.com/fruits/star-apple/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/star-apple/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Gac fruit",
+    "slug": "gac",
+    "url": "https://fruitlore.com/fruits/gac/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/gac/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Egg fruit",
+    "slug": "canistel",
+    "url": "https://fruitlore.com/fruits/canistel/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/canistel/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Custard apple",
+    "slug": "sugar-apple",
+    "url": "https://fruitlore.com/fruits/sugar-apple/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/sugar-apple/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://fruitlore.com/fruits/rambutan/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/rambutan/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://fruitlore.com/fruits/guava/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/guava/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Egg fruit",
+    "slug": "egg-fruit",
+    "url": "https://www.taamiberry.com/fruit/egg-fruit",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/egg-fruit"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://fruitlore.com/fruits/papaya/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/papaya/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://fruitlore.com/fruits/banana/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/banana/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://fruitlore.com/fruits/kwai-muk/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/kwai-muk/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://fruitlore.com/fruits/strawberry/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/strawberry/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://fruitlore.com/fruits/pomegranate/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/pomegranate/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://fruitlore.com/fruits/coconut/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/coconut/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://www.taamiberry.com/fruit/coconut",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/coconut"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://fruitlore.com/fruits/screwpine/",
+    "status": 404,
+    "final": "https://fruitlore.com/fruits/screwpine/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://fruitlore.com/fruits/giant-granadilla/",
+    "status": 200,
+    "final": "https://fruitlore.com/fruits/giant-granadilla/"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://fruitlore.com/fruits/custard-apple/",
+    "status": 404,
+    "final": "https://fruitlore.com/fruits/custard-apple/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://www.taamiberry.com/fruit/kwai-muk",
+    "status": 404,
+    "final": "https://www.taamiberry.com/fruit/kwai-muk"
+  },
+  {
+    "site": "FruitLore",
+    "fruit": "Wild banana",
+    "slug": "wild-banana",
+    "url": "https://fruitlore.com/fruits/wild-banana/",
+    "status": 404,
+    "final": "https://fruitlore.com/fruits/wild-banana/"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://www.taamiberry.com/fruit/jackfruit",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/jackfruit"
+  },
+  {
+    "site": "TaamiBerry",
+    "fruit": "Gac fruit",
+    "slug": "gac-fruit",
+    "url": "https://www.taamiberry.com/fruit/gac-fruit",
+    "status": 200,
+    "final": "https://www.taamiberry.com/fruit/gac-fruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://frutopedia.com/en/soursop",
+    "status": 404,
+    "final": "https://frutopedia.com/en/soursop"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Snake fruit",
+    "slug": "snake-fruit",
+    "url": "https://frutopedia.com/en/snake-fruit",
+    "status": 404,
+    "final": "https://frutopedia.com/en/snake-fruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://frutopedia.com/en/mangosteen",
+    "status": 404,
+    "final": "https://frutopedia.com/en/mangosteen"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://frutopedia.com/en/tamarillo",
+    "status": 404,
+    "final": "https://frutopedia.com/en/tamarillo"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://frutopedia.com/en/durian",
+    "status": 404,
+    "final": "https://frutopedia.com/en/durian"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://frutopedia.com/en/screwpine",
+    "status": 404,
+    "final": "https://frutopedia.com/en/screwpine"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://frutopedia.com/en/cempedak",
+    "status": 404,
+    "final": "https://frutopedia.com/en/cempedak"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra-palm",
+    "url": "https://frutopedia.com/en/palmyra-palm",
+    "status": 404,
+    "final": "https://frutopedia.com/en/palmyra-palm"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://frutopedia.com/en/giant-granadilla",
+    "status": 404,
+    "final": "https://frutopedia.com/en/giant-granadilla"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://frutopedia.com/en/dragon-fruit",
+    "status": 404,
+    "final": "https://frutopedia.com/en/dragon-fruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://frutopedia.com/en/longan",
+    "status": 404,
+    "final": "https://frutopedia.com/en/longan"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://frutopedia.com/en/sapodilla",
+    "status": 404,
+    "final": "https://frutopedia.com/en/sapodilla"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Egg fruit",
+    "slug": "egg-fruit",
+    "url": "https://frutopedia.com/en/egg-fruit",
+    "status": 404,
+    "final": "https://frutopedia.com/en/egg-fruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://frutopedia.com/en/jackfruit",
+    "status": 404,
+    "final": "https://frutopedia.com/en/jackfruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://frutopedia.com/en/banana",
+    "status": 404,
+    "final": "https://frutopedia.com/en/banana"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://frutopedia.com/en/custard-apple",
+    "status": 404,
+    "final": "https://frutopedia.com/en/custard-apple"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://frutopedia.com/en/cupuacu",
+    "status": 404,
+    "final": "https://frutopedia.com/en/cupuacu"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://frutopedia.com/en/papaya",
+    "status": 404,
+    "final": "https://frutopedia.com/en/papaya"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://frutopedia.com/en/strawberry",
+    "status": 404,
+    "final": "https://frutopedia.com/en/strawberry"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://frutopedia.com/en/star-apple",
+    "status": 404,
+    "final": "https://frutopedia.com/en/star-apple"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://frutopedia.com/en/guava",
+    "status": 404,
+    "final": "https://frutopedia.com/en/guava"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://frutopedia.com/en/kwai-muk",
+    "status": 404,
+    "final": "https://frutopedia.com/en/kwai-muk"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Gac fruit",
+    "slug": "gac-fruit",
+    "url": "https://frutopedia.com/en/gac-fruit",
+    "status": 404,
+    "final": "https://frutopedia.com/en/gac-fruit"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://frutopedia.com/en/rambutan",
+    "status": 404,
+    "final": "https://frutopedia.com/en/rambutan"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://frutopedia.com/en/coconut",
+    "status": 404,
+    "final": "https://frutopedia.com/en/coconut"
+  },
+  {
+    "site": "Frutopedia",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://frutopedia.com/en/pomegranate",
+    "status": 404,
+    "final": "https://frutopedia.com/en/pomegranate"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://fruitsinfo.com/cempedak-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/cempedak-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra-palm",
+    "url": "https://fruitsinfo.com/palmyra-palm-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/palmyra-palm-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://fruitsinfo.com/longan-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/longan-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Snake fruit",
+    "slug": "snake-fruit",
+    "url": "https://fruitsinfo.com/snake-fruit-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/snake-fruit-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://fruitsinfo.com/durian-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/durian-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://fruitsinfo.com/dragon-fruit-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/dragon-fruit-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://fruitsinfo.com/sapodilla-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/sapodilla-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://fruitsinfo.com/screwpine-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/screwpine-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://fruitsinfo.com/mangosteen-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/mangosteen-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://fruitsinfo.com/soursop-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/soursop-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://fruitsinfo.com/giant-granadilla-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/giant-granadilla-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://fruitsinfo.com/tamarillo-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/tamarillo-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://fruitsinfo.com/jackfruit-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/jackfruit-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://fruitsinfo.com/cupuacu-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/cupuacu-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://fruitsinfo.com/star-apple-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/star-apple-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://fruitguides.com/exotic/durian",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/durian"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://fruitguides.com/exotic/mangosteen",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/mangosteen"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://fruitsinfo.com/custard-apple-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/custard-apple-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://fruitsinfo.com/kwai-muk-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/kwai-muk-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Gac fruit",
+    "slug": "gac-fruit",
+    "url": "https://fruitsinfo.com/gac-fruit-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/gac-fruit-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Egg fruit",
+    "slug": "egg-fruit",
+    "url": "https://fruitsinfo.com/egg-fruit-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/egg-fruit-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://fruitguides.com/exotic/sapodilla",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/sapodilla"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://fruitsinfo.com/rambutan-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/rambutan-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://fruitguides.com/exotic/longan",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/longan"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://fruitguides.com/exotic/cempedak",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/cempedak"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://fruitguides.com/exotic/screwpine",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/screwpine"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra-palm",
+    "url": "https://fruitguides.com/exotic/palmyra-palm",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/palmyra-palm"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://fruitguides.com/exotic/soursop",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/soursop"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://fruitguides.com/exotic/dragon-fruit",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/dragon-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://fruitguides.com/exotic/tamarillo",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/tamarillo"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Snake fruit",
+    "slug": "snake-fruit",
+    "url": "https://fruitguides.com/exotic/snake-fruit",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/snake-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://fruitguides.com/exotic/giant-granadilla",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/giant-granadilla"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Gac fruit",
+    "slug": "gac-fruit",
+    "url": "https://fruitguides.com/exotic/gac-fruit",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/gac-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://fruitguides.com/exotic/cupuacu",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/cupuacu"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://fruitguides.com/exotic/star-apple",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/star-apple"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://fruitsinfo.com/guava-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/guava-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Egg fruit",
+    "slug": "egg-fruit",
+    "url": "https://fruitguides.com/exotic/egg-fruit",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/egg-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://fruitguides.com/exotic/jackfruit",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/jackfruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://fruitguides.com/exotic/custard-apple",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/custard-apple"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://fruitsinfo.com/papaya-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/papaya-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://fruitsinfo.com/banana-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/banana-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://fruitguides.com/exotic/papaya",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/papaya"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://fruitguides.com/exotic/rambutan",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/rambutan"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://fruitguides.com/exotic/coconut",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/coconut"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://fruitsinfo.com/strawberry-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/strawberry-fruit"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://fruitguides.com/exotic/pomegranate",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/pomegranate"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://fruitguides.com/exotic/strawberry",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/strawberry"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://fruitguides.com/exotic/guava",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/guava"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://fruitguides.com/exotic/banana",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/banana"
+  },
+  {
+    "site": "FruitGuides",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://fruitguides.com/exotic/kwai-muk",
+    "status": "URLError",
+    "final": "https://fruitguides.com/exotic/kwai-muk"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://freshiefruit.com/varieties/durian/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/durian/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://freshiefruit.com/varieties/longan/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/longan/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://freshiefruit.com/varieties/soursop/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/soursop/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://freshiefruit.com/varieties/sapodilla/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/sapodilla/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://freshiefruit.com/varieties/mangosteen/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/mangosteen/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Snake fruit",
+    "slug": "salak",
+    "url": "https://freshiefruit.com/varieties/salak/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/salak/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://freshiefruit.com/varieties/cempedak/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/cempedak/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://freshiefruit.com/varieties/screwpine/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/screwpine/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://freshiefruit.com/varieties/dragon-fruit/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/dragon-fruit/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra",
+    "url": "https://freshiefruit.com/varieties/palmyra/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/palmyra/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Gac fruit",
+    "slug": "gac",
+    "url": "https://freshiefruit.com/varieties/gac/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/gac/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://freshiefruit.com/varieties/cupuacu/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/cupuacu/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://freshiefruit.com/varieties/tamarillo/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/tamarillo/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://freshiefruit.com/varieties/giant-granadilla/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/giant-granadilla/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://freshiefruit.com/varieties/star-apple/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/star-apple/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://freshiefruit.com/varieties/guava/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/guava/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://freshiefruit.com/varieties/custard-apple/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/custard-apple/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://freshiefruit.com/varieties/jackfruit/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/jackfruit/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Egg fruit",
+    "slug": "canistel",
+    "url": "https://freshiefruit.com/varieties/canistel/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/canistel/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://freshiefruit.com/varieties/rambutan/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/rambutan/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/durian/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/durian/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/mangosteen/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/mangosteen/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/sapodilla/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/sapodilla/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/longan/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/longan/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/palmyra/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/palmyra/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/screwpine/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/screwpine/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/cempedak/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/cempedak/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/dragon-fruit/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/dragon-fruit/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Snake fruit",
+    "slug": "salak",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/salak/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/salak/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/soursop/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/soursop/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/tamarillo/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/tamarillo/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/giant-granadilla/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/giant-granadilla/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Gac fruit",
+    "slug": "gac",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/gac/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/gac/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Egg fruit",
+    "slug": "canistel",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/canistel/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/canistel/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/cupuacu/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/cupuacu/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/star-apple/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/star-apple/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/jackfruit/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/jackfruit/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/rambutan/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/rambutan/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/custard-apple/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/custard-apple/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/guava/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/guava/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/papaya/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/papaya/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/kwai-muk/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/kwai-muk/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/strawberry/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/strawberry/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/banana/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/banana/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/pomegranate/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/pomegranate/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://freshiefruit.com/varieties/kwai-muk/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/kwai-muk/"
+  },
+  {
+    "site": "HaveAPlant",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://fruitsandveggies.org/fruits-and-veggies-101/coconut/",
+    "status": "URLError",
+    "final": "https://fruitsandveggies.org/fruits-and-veggies-101/coconut/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://freshiefruit.com/varieties/strawberry/",
+    "status": 200,
+    "final": "https://freshiefruit.com/varieties/strawberry/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://freshiefruit.com/varieties/pomegranate/",
+    "status": 200,
+    "final": "https://freshiefruit.com/varieties/pomegranate/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://freshiefruit.com/varieties/banana/",
+    "status": 200,
+    "final": "https://freshiefruit.com/varieties/banana/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://freshiefruit.com/varieties/coconut/",
+    "status": 404,
+    "final": "https://freshiefruit.com/varieties/coconut/"
+  },
+  {
+    "site": "Freshie",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://freshiefruit.com/varieties/papaya/",
+    "status": 200,
+    "final": "https://freshiefruit.com/varieties/papaya/"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://fruitsinfo.com/coconut-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/coconut-fruit"
+  },
+  {
+    "site": "FruitsInfo",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://fruitsinfo.com/pomegranate-fruit",
+    "status": 404,
+    "final": "https://fruitsinfo.com/pomegranate-fruit"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Durian",
+    "slug": "durian",
+    "url": "https://foodprint.org/real-food/durian/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/durian/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Dragon fruit",
+    "slug": "dragon-fruit",
+    "url": "https://foodprint.org/real-food/dragon-fruit/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/dragon-fruit/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Longan",
+    "slug": "longan",
+    "url": "https://foodprint.org/real-food/longan/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/longan/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Cempedak",
+    "slug": "cempedak",
+    "url": "https://foodprint.org/real-food/cempedak/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/cempedak/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Jackfruit",
+    "slug": "jackfruit",
+    "url": "https://foodprint.org/real-food/jackfruit/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/jackfruit/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Egg fruit",
+    "slug": "canistel",
+    "url": "https://foodprint.org/real-food/canistel/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/canistel/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Palmyra palm fruit",
+    "slug": "palmyra",
+    "url": "https://foodprint.org/real-food/palmyra/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/palmyra/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Snake fruit",
+    "slug": "salak",
+    "url": "https://foodprint.org/real-food/salak/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/salak/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Mangosteen",
+    "slug": "mangosteen",
+    "url": "https://foodprint.org/real-food/mangosteen/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/mangosteen/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Screwpine",
+    "slug": "screwpine",
+    "url": "https://foodprint.org/real-food/screwpine/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/screwpine/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Soursop",
+    "slug": "soursop",
+    "url": "https://foodprint.org/real-food/soursop/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/soursop/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Sapodilla",
+    "slug": "sapodilla",
+    "url": "https://foodprint.org/real-food/sapodilla/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/sapodilla/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Giant granadilla",
+    "slug": "giant-granadilla",
+    "url": "https://foodprint.org/real-food/giant-granadilla/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/giant-granadilla/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Gac fruit",
+    "slug": "gac",
+    "url": "https://foodprint.org/real-food/gac/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/gac/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Star apple",
+    "slug": "star-apple",
+    "url": "https://foodprint.org/real-food/star-apple/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/star-apple/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Cupua\u00e7u",
+    "slug": "cupuacu",
+    "url": "https://foodprint.org/real-food/cupuacu/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/cupuacu/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Guava",
+    "slug": "guava",
+    "url": "https://foodprint.org/real-food/guava/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/guavas/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Tamarillo",
+    "slug": "tamarillo",
+    "url": "https://foodprint.org/real-food/tamarillo/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/tamarillo/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Papaya",
+    "slug": "papaya",
+    "url": "https://foodprint.org/real-food/papaya/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/papayas/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Wild banana",
+    "slug": "banana",
+    "url": "https://foodprint.org/real-food/banana/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/bananas/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Rambutan",
+    "slug": "rambutan",
+    "url": "https://foodprint.org/real-food/rambutan/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/rambutan/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Custard apple",
+    "slug": "custard-apple",
+    "url": "https://foodprint.org/real-food/custard-apple/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/custard-apple/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Kwai muk",
+    "slug": "kwai-muk",
+    "url": "https://foodprint.org/real-food/kwai-muk/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/kwai-muk/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Strawberry",
+    "slug": "strawberry",
+    "url": "https://foodprint.org/real-food/strawberry/",
+    "status": 404,
+    "final": "https://foodprint.org/real-food/strawberry/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Pomegranate",
+    "slug": "pomegranate",
+    "url": "https://foodprint.org/real-food/pomegranate/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/pomegranates/"
+  },
+  {
+    "site": "FoodPrint",
+    "fruit": "Pink coconut",
+    "slug": "coconut",
+    "url": "https://foodprint.org/real-food/coconut/",
+    "status": 200,
+    "final": "https://foodprint.org/real-food/coconuts/"
+  }
+]

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fruit Info — Tropical fruit notes from Fitshortie</title>
-  <meta name="description" content="Fruit Info collects tasting notes, fruit names, and photos from Fitshortie YouTube videos, Shorts, and Instagram posts by Simon and Tina." />
+  <title>Fruit Info — Taste, season, nutrition, and sources</title>
+  <meta name="description" content="Fruit Info collects tasting notes from public fruit channels and checks names and nutrition against GBIF, Kew, and USDA FoodData Central." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -203,6 +203,44 @@
       border-radius: 999px;
       padding: 12px 16px;
     }
+    .az {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 18px;
+    }
+    .az button {
+      min-width: 34px;
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 10px;
+      padding: 6px 8px;
+      cursor: pointer;
+    }
+    .az button.active, .chip.active { background: var(--leaf); color: white; border-color: var(--leaf); }
+    .sci { color: var(--muted); font-size: 0.88rem; font-style: italic; margin: 0 0 8px; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .pill {
+      background: rgba(31, 77, 50, 0.08);
+      color: var(--leaf);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .source-grid, .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .source-card, .guide-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+      text-decoration: none;
+    }
+    .source-card p, .guide-card p { color: var(--muted); margin: 8px 0 0; }
     .chip {
       border: 1px solid var(--line);
       background: white;
@@ -306,6 +344,16 @@
     .modal-img { width: 100%; height: 280px; object-fit: cover; }
     .modal-body { padding: 22px; }
     .modal-body p { color: var(--muted); }
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+    .source-links a {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: white;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-size: 0.86rem;
+    }
     .close {
       position: absolute;
       top: 12px;
@@ -328,7 +376,7 @@
     .empty { display: none; color: var(--muted); padding: 24px 0; }
 
     @media (max-width: 900px) {
-      .hero, .about, .grid, .media-grid, .stats, .ig-grid, .ig-card, .tools, .detail-grid, .compare-grid, .tool-grid, .kv {
+      .hero, .about, .grid, .media-grid, .stats, .ig-grid, .ig-card, .tools, .detail-grid, .compare-grid, .tool-grid, .kv, .source-grid, .guide-grid {
         grid-template-columns: 1fr;
       }
       .hero-visual, .hero-visual img { min-height: 280px; height: 280px; }
@@ -345,9 +393,11 @@
       <nav>
         <a href="#fruits">Fruits</a>
         <a href="#tools">Tools</a>
+        <a href="#guides">Guides</a>
         <a href="#videos">YouTube</a>
         <a href="#shorts">Shorts</a>
         <a href="#instagram">Instagram</a>
+        <a href="#sources">Sources</a>
       </nav>
     </div>
   </header>
@@ -355,17 +405,16 @@
   <main id="top" class="wrap">
     <section class="hero">
       <div>
-        <div class="kicker">From YouTube, Shorts, and Instagram</div>
-        <h1>Tropical fruit notes, gathered in one place.</h1>
+        <div class="kicker">Tasting notes, taxonomy, and sourced nutrition</div>
+        <h1>Know the fruit before you taste it.</h1>
         <p class="lead">
-          Fruit Info shares fruit names, tasting notes, and pictures taken from the public Fitshortie
-          channels of Simon and Tina. They hunt rare tropical fruit, film openings and tastings, and
-          post the same finds on YouTube and Instagram.
+          Fruit Info gathers tasting notes from Fitshortie, Miami Fruit, and Fruit Hunters, then
+          checks names and nutrition against public references such as GBIF, Kew, and USDA FoodData Central.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#fruits">Browse the fruit library</a>
-          <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw" target="_blank" rel="noreferrer">YouTube channel</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/fitshortie/?hl=en" target="_blank" rel="noreferrer">Instagram @fitshortie</a>
+          <a class="btn btn-ghost" href="#tools">Compare and calculate</a>
+          <a class="btn btn-ghost" href="#sources">See research sources</a>
         </div>
       </div>
       <div class="hero-visual">
@@ -378,10 +427,10 @@
     </section>
 
     <div class="stats">
-      <article><strong>1.95M</strong><span>YouTube subscribers</span></article>
-      <article><strong>2.3M</strong><span>Instagram followers</span></article>
-      <article><strong>1.3K+</strong><span>YouTube videos and Shorts</span></article>
-      <article><strong>10+ yrs</strong><span>Fruit hunting on camera</span></article>
+      <article><strong id="stat-fruits">26</strong><span>Fruit records in JSONL</span></article>
+      <article><strong>14</strong><span>Field groups per fruit</span></article>
+      <article><strong>21</strong><span>Research sources listed</span></article>
+      <article><strong>100 g</strong><span>Nutrition serving size</span></article>
     </div>
 
     <section id="about">
@@ -407,7 +456,7 @@
       <div class="section-head">
         <div>
           <h2>Fruit library</h2>
-          <p>Open a card for the full fruit record: identity, taste, nutrition, growing, storage, languages, and source links.</p>
+          <p>Browse A to Z, search by common or scientific name, and open a card for taste, season, nutrition, storage, and source links.</p>
         </div>
       </div>
       <div class="toolbar">
@@ -418,7 +467,9 @@
         <button class="chip" data-filter="bali">Bali</button>
         <button class="chip" data-filter="asia">Southeast Asia</button>
         <button class="chip" data-filter="americas">Americas</button>
+        <button class="chip" data-filter="az">A to Z</button>
       </div>
+      <div id="az-bar" class="az"></div>
       <div id="fruit-grid" class="grid"></div>
       <p id="empty" class="empty">No fruits match that search.</p>
     </section>
@@ -427,7 +478,7 @@
       <div class="section-head">
         <div>
           <h2>Fruit tools</h2>
-          <p>Compare two fruits, scale nutrition by grams, and browse a simple seasonal calendar.</p>
+          <p>Compare taste, season, origin, storage, and nutrition. Scale a serving by grams, then browse the seasonal calendar.</p>
         </div>
       </div>
       <div class="tools">
@@ -448,6 +499,16 @@
         <h3>Seasonal fruit calendar</h3>
         <div id="season-list" class="detail-grid"></div>
       </div>
+    </section>
+
+    <section id="guides">
+      <div class="section-head">
+        <div>
+          <h2>How to choose, ripen, and store</h2>
+          <p>Practical notes combined from the fruit records and public reference pages: what ripe looks like, and how to keep the fruit after you buy it.</p>
+        </div>
+      </div>
+      <div id="guide-grid" class="guide-grid"></div>
     </section>
 
     <section id="videos">
@@ -474,23 +535,36 @@
       <div class="section-head">
         <div>
           <h2>Instagram posts and reels</h2>
-          <p>Public captions from @fitshortie, with fruit photos and a link back to the original post.</p>
+          <p>Public captions from @fitshortie, @miamifruit, and @fruithuntersco, with a link back to the original post.</p>
         </div>
       </div>
       <div id="ig-grid" class="ig-grid"></div>
+    </section>
+
+    <section id="sources">
+      <div class="section-head">
+        <div>
+          <h2>Research sources</h2>
+          <p>These are the public channels, encyclopedias, and scientific databases used to build and check the fruit records. Open a fruit card to see the matching competitor pages for that fruit.</p>
+        </div>
+      </div>
+      <div id="source-grid" class="source-grid"></div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
       <p>
-        Fruit Info is a fan-style information page built from public Fitshortie YouTube and Instagram posts.
-        Tasting notes are the creators’ own descriptions. They say they are not doctors. Fruit photos come
-        from Wikimedia Commons and YouTube thumbnails. Always check the original post before relying on a claim.
+        Fruit Info is a fan-style information page built from public fruit channels and checked against
+        public taxonomy and nutrition references. Tasting notes are the creators’ own descriptions.
+        Nutrition values are informational and not medical advice. Fruit photos come from Wikimedia Commons
+        and YouTube thumbnails. Always check the original post or database before relying on a claim.
       </p>
       <div class="source-row">
-        <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw" target="_blank" rel="noreferrer">youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw</a>
-        <a class="btn btn-ghost" href="https://www.instagram.com/fitshortie/?hl=en" target="_blank" rel="noreferrer">instagram.com/fitshortie</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw" target="_blank" rel="noreferrer">Fitshortie YouTube</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/fitshortie/?hl=en" target="_blank" rel="noreferrer">@fitshortie</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/miamifruit/?hl=en" target="_blank" rel="noreferrer">@miamifruit</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/fruithuntersco/?hl=en" target="_blank" rel="noreferrer">@fruithuntersco</a>
       </div>
     </div>
   </footer>
@@ -505,6 +579,7 @@
         <p id="modal-taste"></p>
         <p id="modal-how"></p>
         <p id="modal-source"></p>
+        <div id="modal-links" class="source-links"></div>
         <div id="modal-details" class="detail-grid"></div>
       </div>
     </div>
@@ -513,82 +588,24 @@
   <script>
     let fruits = [];
     let fruitRecords = [];
-
-    const videos = [
-      { id: "NNC_-zT7o4o", title: "This Fruit Is Worth the Hype", note: "Screwpine, palmyra palm, and the top 5 sweetest fruits." },
-      { id: "tfkV9Jnnr7Y", title: "This Fruit Has the Brightest Colors", note: "Seeded banana, screwpine, longan, and sapodilla." },
-      { id: "OyodveSGuIw", title: "Top 10 Fruits That Changed Everything For Me", note: "Durian, guava, dragon fruit, gac, snake fruit, and more." },
-      { id: "mnqeA7IXnlQ", title: "This Fruit Is More Beautiful Inside", note: "A recent Fitshortie tasting video." },
-      { id: "faxvDVh33Fw", title: "3 Fruits That Taste Better Than They Look", note: "Short tasting video from the channel." },
-      { id: "Pogd8nP018U", title: "Top 10 Fruits That Are Impossible To Forget", note: "A recent top-10 fruit countdown." },
-      { id: "FgAOGiiOIeM", title: "This Fruit Is Nature's Candy", note: "Top 3 exotic fruits." },
-      { id: "cfGxoQSDwnY", title: "This Fruit Is a True Tropical Gem", note: "A tropical fruit the channel says is worth adding to a list." },
-      { id: "Yhk2WE48eLg", title: "The Most Incredible Fruits Worth Trying", note: "A recent long-form fruit roundup." }
-    ];
-
-    const shorts = [
-      { id: "sd0NwfTaFDQ", title: "The Most Amazing Fruit In The World", note: "Screwpine / pandanus opening and taste." },
-      { id: "3j6ReTxMeac", title: "Brown Sugar Fruit", note: "Sapodilla, also called chico." },
-      { id: "LxUgALEJuiI", title: "Top 5 Sweetest Fruits", note: "Sapodilla, longan, egg fruit, durian, cempedak." },
-      { id: "Ngar-dF014s", title: "This fruit tastes like alcohol!", note: "Kwai muk, sour like cherry liquor." }
-    ];
-
-    const instagram = [
-      {
-        title: "Top 5 Fruits In Bali",
-        caption: "5. Mangosteen, 4. Dragon fruit, 3. Utu, 2. Wani white mango, 1. Durian.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Durian_in_black.jpg",
-        url: "https://www.instagram.com/fitshortie/reel/CtbXyawBAaX/"
-      },
-      {
-        title: "Top 5 Fruits",
-        caption: "Tamarillo tastes like pizza sauce, soursop is sweet, sour and creamy, granadilla is sweet and floral, mangosteen is the queen, snake fruit has garlic texture with apple flavor.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Solanum_betaceum-IMG_0242.jpg",
-        url: "https://www.instagram.com/fitshortie/reel/C0giO7dBJxv/"
-      },
-      {
-        title: "TOP 9 Fruits in Vietnam",
-        caption: "Gac fruit, giant passion fruit, nipa palm, screwpine, kadsura, durian, custard apple, star apple, sapodilla.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Qua_Gac.JPG",
-        url: "https://www.instagram.com/fitshortie/reel/DHsaRihTL7K/"
-      },
-      {
-        title: "Top 5 weirdest fruits",
-        caption: "Gac fruit, nipa palm, screwpine, giant granadilla, and kadsura, which they say looks like alien dragon eggs.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Pandanus_utilis_fruit.JPG",
-        url: "https://www.instagram.com/fitshortie/reel/CttfUM-BvZj/"
-      },
-      {
-        title: "Top 5 Fruits In Costa Rica",
-        caption: "Biggest soursop, pink bananas, cupuaçu, cassabanana, and safou or butter pear.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Annona_muricata_1.jpg",
-        url: "https://www.instagram.com/fitshortie/reel/C0d9hqtB_Jq/"
-      },
-      {
-        title: "Top 3 Fruits High In Iron",
-        caption: "Strawberries, pomegranate, and red dragon fruit.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg",
-        url: "https://www.instagram.com/fitshortie/reel/Cr08IYHong1/"
-      },
-      {
-        title: "Know thy Artocarpus",
-        caption: "Jackfruit, cempedak, cempejack, tarap, and rare mentawak, with tasting notes for each.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_jackfruit_is_holding_on_to_the_tree.jpg",
-        url: "https://www.instagram.com/fitshortie/p/C03CIRChg1y/"
-      },
-      {
-        title: "Brown sugar fruit",
-        caption: "The sweetest, juiciest fruit ever. A truly ripe one can taste like pure brown sugar.",
-        image: "https://upload.wikimedia.org/wikipedia/commons/0/00/%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg",
-        url: "https://www.instagram.com/fitshortie/reel/CtwLyqLBtG8/"
-      }
-    ];
+    let videos = [];
+    let shorts = [];
+    let instagram = [];
+    let sources = [];
 
     const fruitGrid = document.getElementById("fruit-grid");
     const empty = document.getElementById("empty");
     const search = document.getElementById("search");
     const modal = document.getElementById("fruit-modal");
     let activeFilter = "all";
+    let activeLetter = "all";
+
+    async function loadJsonl(path) {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error(`Could not load ${path}`);
+      const text = await response.text();
+      return text.split("\n").map((line) => line.trim()).filter(Boolean).map((line) => JSON.parse(line));
+    }
 
     function escapeHtml(value) {
       return String(value)
@@ -606,7 +623,9 @@
       if (value === null || value === undefined || value === "") return "Not available from current research";
       if (Array.isArray(value)) {
         if (!value.length) return "Not available from current research";
-        if (typeof value[0] === "object") return value.map((item) => displayValue(item)).join("; ");
+        if (typeof value[0] === "object") {
+          return value.map((item) => item.name && item.url ? `${item.name}: ${item.url}` : displayValue(item)).join("; ");
+        }
         return value.join(", ");
       }
       if (typeof value === "object") return JSON.stringify(value);
@@ -636,23 +655,45 @@
       const scientific = record ? record.basicInformation.scientificName : "";
       const languages = record ? Object.values(record.multilingualInformation).filter(Boolean).join(" ") : "";
       const hay = [fruit.name, fruit.aka, fruit.taste, fruit.how, fruit.source, tags, scientific, languages].join(" ").toLowerCase();
-      const filterOk = activeFilter === "all" || fruit.tags.includes(activeFilter);
-      return filterOk && (!q || hay.includes(q));
+      const filterOk = activeFilter === "all" || activeFilter === "az" || fruit.tags.includes(activeFilter);
+      const letterOk = activeLetter === "all" || fruit.name.toUpperCase().startsWith(activeLetter);
+      return filterOk && letterOk && (!q || hay.includes(q));
+    }
+
+    function renderAzBar() {
+      const letters = [...new Set(fruits.map((fruit) => fruit.name[0].toUpperCase()))].sort();
+      document.getElementById("az-bar").innerHTML = [`<button data-letter="all" class="${activeLetter === "all" ? "active" : ""}">All</button>`]
+        .concat(letters.map((letter) => `<button data-letter="${letter}" class="${activeLetter === letter ? "active" : ""}">${letter}</button>`))
+        .join("");
     }
 
     function renderFruits() {
-      const visible = fruits.filter(fruitMatches);
-      fruitGrid.innerHTML = visible.map((fruit, index) => `
+      let visible = fruits.filter(fruitMatches);
+      if (activeFilter === "az") {
+        visible = [...visible].sort((a, b) => a.name.localeCompare(b.name));
+      }
+      fruitGrid.innerHTML = visible.map((fruit) => {
+        const record = fruitRecords.find((item) => item.card.name === fruit.name);
+        const scientific = record ? record.basicInformation.scientificName : "";
+        const calories = record ? record.nutritionalInformation.calories : null;
+        const season = record ? record.basicInformation.season : "";
+        return `
         <button class="card" data-index="${fruits.indexOf(fruit)}">
           <img src="${fruit.image}" alt="${fruit.name}" loading="lazy" />
           <div class="card-body">
-            <div class="tag">${fruit.aka}</div>
-            <h3>${fruit.name}</h3>
-            <p>${fruit.taste}</p>
+            <div class="tag">${escapeHtml(fruit.aka)}</div>
+            <h3>${escapeHtml(fruit.name)}</h3>
+            <p class="sci">${escapeHtml(scientific)}</p>
+            <p>${escapeHtml(fruit.taste)}</p>
+            <div class="meta-row">
+              <span class="pill">${escapeHtml(displayValue(calories))}</span>
+              <span class="pill">${escapeHtml(displayValue(season))}</span>
+            </div>
           </div>
-        </button>
-      `).join("");
+        </button>`;
+      }).join("");
       empty.style.display = visible.length ? "none" : "block";
+      renderAzBar();
     }
 
     function renderMedia(list, target, shortsMode) {
@@ -673,9 +714,9 @@
         <a class="ig-card" href="${item.url}" target="_blank" rel="noreferrer">
           <img src="${item.image}" alt="${item.title}" loading="lazy" />
           <div class="card-body">
-            <div class="tag">Instagram @fitshortie</div>
-            <h3>${item.title}</h3>
-            <p>${item.caption}</p>
+            <div class="tag">Instagram @${escapeHtml(item.account || "fitshortie")}</div>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.caption)}</p>
           </div>
         </a>
       `).join("");
@@ -691,8 +732,18 @@
       document.getElementById("modal-title").textContent = fruit.name;
       document.getElementById("modal-taste").textContent = fruit.taste;
       document.getElementById("modal-how").textContent = fruit.how;
-      document.getElementById("modal-source").innerHTML = `Source: <a href="${fruit.sourceUrl}" target="_blank" rel="noreferrer">${fruit.source}</a>`;
       const record = fruitRecords.find((item) => item.card.name === fruit.name);
+      const gbif = record && record.basicInformation.gbifUrl
+        ? ` · <a href="${record.basicInformation.gbifUrl}" target="_blank" rel="noreferrer">GBIF</a>`
+        : "";
+      const kew = record && record.basicInformation.kewUrl
+        ? ` · <a href="${record.basicInformation.kewUrl}" target="_blank" rel="noreferrer">Kew POWO</a>`
+        : "";
+      document.getElementById("modal-source").innerHTML = `Source: <a href="${fruit.sourceUrl}" target="_blank" rel="noreferrer">${fruit.source}</a>${gbif}${kew}`;
+      const links = record && record.dataManagement.sourceLinks ? record.dataManagement.sourceLinks : [];
+      document.getElementById("modal-links").innerHTML = links.map((item) =>
+        `<a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.name)}</a>`
+      ).join("");
       document.getElementById("modal-details").innerHTML = record ? [
         renderFields("1. Basic Information", record.basicInformation),
         renderFields("2. Physical Characteristics", record.physicalCharacteristics),
@@ -722,8 +773,16 @@
         document.querySelectorAll(".chip").forEach((item) => item.classList.remove("active"));
         chip.classList.add("active");
         activeFilter = chip.dataset.filter;
+        if (activeFilter !== "az") activeLetter = "all";
         renderFruits();
       });
+    });
+
+    document.getElementById("az-bar").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      activeLetter = button.dataset.letter;
+      renderFruits();
     });
 
     search.addEventListener("input", renderFruits);
@@ -753,11 +812,15 @@
         <div class="detail-block">
           <h3>${item.basicInformation.fruitName}</h3>
           <div class="kv">
-            <span>Scientific name</span><span>${displayValue(item.basicInformation.scientificName)}</span>
-            <span>Taste</span><span>${displayValue(item.physicalCharacteristics.taste)}</span>
-            <span>Calories</span><span>${displayValue(item.nutritionalInformation.calories)}</span>
-            <span>Vitamin C</span><span>${displayValue(item.nutritionalInformation.vitaminC)}</span>
-            <span>Origin</span><span>${displayValue(item.basicInformation.origin)}</span>
+            <span>Scientific name</span><span>${escapeHtml(displayValue(item.basicInformation.scientificName))}</span>
+            <span>Taste</span><span>${escapeHtml(displayValue(item.physicalCharacteristics.taste))}</span>
+            <span>Season</span><span>${escapeHtml(displayValue(item.basicInformation.season))}</span>
+            <span>Calories</span><span>${escapeHtml(displayValue(item.nutritionalInformation.calories))}</span>
+            <span>Fiber</span><span>${escapeHtml(displayValue(item.nutritionalInformation.dietaryFiber))}</span>
+            <span>Vitamin C</span><span>${escapeHtml(displayValue(item.nutritionalInformation.vitaminC))}</span>
+            <span>Potassium</span><span>${escapeHtml(displayValue(item.nutritionalInformation.potassium))}</span>
+            <span>Origin</span><span>${escapeHtml(displayValue(item.basicInformation.origin))}</span>
+            <span>How to store</span><span>${escapeHtml(displayValue(item.storageAndConsumption.howToStore))}</span>
           </div>
         </div>
       `).join("");
@@ -769,14 +832,45 @@
       if (!record) return;
       const calories = parseNumber(record.nutritionalInformation.calories);
       const vitaminC = parseNumber(record.nutritionalInformation.vitaminC);
+      const fiber = parseNumber(record.nutritionalInformation.dietaryFiber);
+      const potassium = parseNumber(record.nutritionalInformation.potassium);
       if (calories === null) {
         document.getElementById("calc-result").textContent = "Nutrition values for this fruit are not verified yet.";
         return;
       }
       const factor = grams / 100;
-      document.getElementById("calc-result").textContent =
-        `${grams} g of ${record.basicInformation.fruitName}: about ${(calories * factor).toFixed(1)} kcal` +
-        (vitaminC === null ? "." : ` and ${(vitaminC * factor).toFixed(1)} mg vitamin C.`);
+      const parts = [`${grams} g of ${record.basicInformation.fruitName}: about ${(calories * factor).toFixed(1)} kcal`];
+      if (fiber !== null) parts.push(`${(fiber * factor).toFixed(1)} g fiber`);
+      if (vitaminC !== null) parts.push(`${(vitaminC * factor).toFixed(1)} mg vitamin C`);
+      if (potassium !== null) parts.push(`${(potassium * factor).toFixed(1)} mg potassium`);
+      document.getElementById("calc-result").textContent = parts.join(", ") + ".";
+    }
+
+    function renderGuides() {
+      const guides = fruitRecords.filter((item) =>
+        item.storageAndConsumption.howToIdentifyRipeFruit ||
+        item.physicalCharacteristics.ripenessIndicators ||
+        item.storageAndConsumption.howToStore
+      );
+      document.getElementById("guide-grid").innerHTML = guides.map((item) => `
+        <article class="guide-card">
+          <h3>${escapeHtml(item.basicInformation.fruitName)}</h3>
+          <p><strong>Select:</strong> ${escapeHtml(displayValue(item.storageAndConsumption.howToSelect))}</p>
+          <p><strong>Ripe when:</strong> ${escapeHtml(displayValue(item.storageAndConsumption.howToIdentifyRipeFruit || item.physicalCharacteristics.ripenessIndicators))}</p>
+          <p><strong>Ripen:</strong> ${escapeHtml(displayValue(item.storageAndConsumption.howToRipen))}</p>
+          <p><strong>Store:</strong> ${escapeHtml(displayValue(item.storageAndConsumption.howToStore))}</p>
+        </article>
+      `).join("");
+    }
+
+    function renderSources() {
+      document.getElementById("source-grid").innerHTML = sources.map((item) => `
+        <a class="source-card" href="${item.url}" target="_blank" rel="noreferrer">
+          <div class="tag">${escapeHtml(item.type)}</div>
+          <h3>${escapeHtml(item.name)}</h3>
+          <p>${escapeHtml(item.role)}</p>
+        </a>
+      `).join("");
     }
 
     function renderTools() {
@@ -796,24 +890,34 @@
       `).join("");
       updateCompare();
       updateCalculator();
+      renderGuides();
     }
 
-    async function loadFruits() {
-      const response = await fetch("data/fruits.json");
-      const payload = await response.json();
-      fruitRecords = payload.fruits;
+    async function loadSite() {
+      const [records, sourceRows, mediaRows] = await Promise.all([
+        loadJsonl("data/fruits.jsonl"),
+        loadJsonl("data/sources.jsonl"),
+        loadJsonl("data/media.jsonl"),
+      ]);
+      fruitRecords = records;
       fruits = fruitRecords.map((item) => item.card);
+      document.getElementById("stat-fruits").textContent = String(fruitRecords.length);
+      sources = sourceRows;
+      videos = mediaRows.filter((item) => item.type === "video");
+      shorts = mediaRows.filter((item) => item.type === "short");
+      instagram = mediaRows.filter((item) => item.type === "instagram");
       renderFruits();
       renderTools();
+      renderSources();
+      renderMedia(videos, "video-grid", false);
+      renderMedia(shorts, "short-grid", true);
+      renderInstagram();
     }
 
-    loadFruits().catch(() => {
+    loadSite().catch(() => {
       empty.style.display = "block";
-      empty.textContent = "Could not load data/fruits.json. Open the site through a local server.";
+      empty.textContent = "Could not load the JSONL data files. Open the site through a local server.";
     });
-    renderMedia(videos, "video-grid", false);
-    renderMedia(shorts, "short-grid", true);
-    renderInstagram();
   </script>
 </body>
 </html>

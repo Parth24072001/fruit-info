@@ -1,0 +1,188 @@
+{
+  "verified": [
+    {
+      "fruit": "Cempedak",
+      "slug": "cempedak",
+      "url": "https://frutopedia.com/en/fruit/cempedak",
+      "title": "Cempedak - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Artocarpus integer"
+    },
+    {
+      "fruit": "Longan",
+      "slug": "longan",
+      "url": "https://frutopedia.com/en/fruit/longan",
+      "title": "Longan - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Dimocarpus longan"
+    },
+    {
+      "fruit": "Mangosteen",
+      "slug": "mangosteen",
+      "url": "https://frutopedia.com/en/fruit/mangosteen",
+      "title": "Mangosteen : Complete Guide | Frutopedia",
+      "scientific": "Garcinia mangostana"
+    },
+    {
+      "fruit": "Sapodilla",
+      "slug": "sapodilla",
+      "url": "https://frutopedia.com/en/fruit/sapodilla",
+      "title": "Sapodilla : Complete Guide | Frutopedia",
+      "scientific": "Manilkara zapota"
+    },
+    {
+      "fruit": "Durian",
+      "slug": "durian",
+      "url": "https://frutopedia.com/en/fruit/durian",
+      "title": "Durian - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Durio zibethinus"
+    },
+    {
+      "fruit": "Tamarillo",
+      "slug": "tamarillo",
+      "url": "https://frutopedia.com/en/fruit/tamarillo",
+      "title": "Tamarillo : Complete Guide | Frutopedia",
+      "scientific": "Solanum betaceum"
+    },
+    {
+      "fruit": "Egg fruit",
+      "slug": "canistel",
+      "url": "https://frutopedia.com/en/fruit/canistel",
+      "title": "Canistel - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Pouteria campechiana"
+    },
+    {
+      "fruit": "Jackfruit",
+      "slug": "jackfruit",
+      "url": "https://frutopedia.com/en/fruit/jackfruit",
+      "title": "Jackfruit : Complete Guide | Frutopedia",
+      "scientific": "Artocarpus heterophyllus"
+    },
+    {
+      "fruit": "Papaya",
+      "slug": "papaya",
+      "url": "https://frutopedia.com/en/fruit/papaya",
+      "title": "Papaya - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Carica papaya"
+    },
+    {
+      "fruit": "Guava",
+      "slug": "guava",
+      "url": "https://frutopedia.com/en/fruit/guava",
+      "title": "Guava - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Psidium guajava"
+    },
+    {
+      "fruit": "Custard apple",
+      "slug": "sugar-apple",
+      "url": "https://frutopedia.com/en/fruit/sugar-apple",
+      "title": "Sugar Apple : Complete Guide | Frutopedia",
+      "scientific": "Annona squamosa"
+    },
+    {
+      "fruit": "Rambutan",
+      "slug": "rambutan",
+      "url": "https://frutopedia.com/en/fruit/rambutan",
+      "title": "Rambutan - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Nephelium lappaceum"
+    },
+    {
+      "fruit": "Wild banana",
+      "slug": "banana",
+      "url": "https://frutopedia.com/en/fruit/banana",
+      "title": "Banana - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Musa"
+    }
+  ],
+  "best": {
+    "Cempedak": {
+      "fruit": "Cempedak",
+      "slug": "cempedak",
+      "url": "https://frutopedia.com/en/fruit/cempedak",
+      "title": "Cempedak - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Artocarpus integer"
+    },
+    "Longan": {
+      "fruit": "Longan",
+      "slug": "longan",
+      "url": "https://frutopedia.com/en/fruit/longan",
+      "title": "Longan - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Dimocarpus longan"
+    },
+    "Mangosteen": {
+      "fruit": "Mangosteen",
+      "slug": "mangosteen",
+      "url": "https://frutopedia.com/en/fruit/mangosteen",
+      "title": "Mangosteen : Complete Guide | Frutopedia",
+      "scientific": "Garcinia mangostana"
+    },
+    "Sapodilla": {
+      "fruit": "Sapodilla",
+      "slug": "sapodilla",
+      "url": "https://frutopedia.com/en/fruit/sapodilla",
+      "title": "Sapodilla : Complete Guide | Frutopedia",
+      "scientific": "Manilkara zapota"
+    },
+    "Durian": {
+      "fruit": "Durian",
+      "slug": "durian",
+      "url": "https://frutopedia.com/en/fruit/durian",
+      "title": "Durian - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Durio zibethinus"
+    },
+    "Tamarillo": {
+      "fruit": "Tamarillo",
+      "slug": "tamarillo",
+      "url": "https://frutopedia.com/en/fruit/tamarillo",
+      "title": "Tamarillo : Complete Guide | Frutopedia",
+      "scientific": "Solanum betaceum"
+    },
+    "Egg fruit": {
+      "fruit": "Egg fruit",
+      "slug": "canistel",
+      "url": "https://frutopedia.com/en/fruit/canistel",
+      "title": "Canistel - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Pouteria campechiana"
+    },
+    "Jackfruit": {
+      "fruit": "Jackfruit",
+      "slug": "jackfruit",
+      "url": "https://frutopedia.com/en/fruit/jackfruit",
+      "title": "Jackfruit : Complete Guide | Frutopedia",
+      "scientific": "Artocarpus heterophyllus"
+    },
+    "Papaya": {
+      "fruit": "Papaya",
+      "slug": "papaya",
+      "url": "https://frutopedia.com/en/fruit/papaya",
+      "title": "Papaya - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Carica papaya"
+    },
+    "Guava": {
+      "fruit": "Guava",
+      "slug": "guava",
+      "url": "https://frutopedia.com/en/fruit/guava",
+      "title": "Guava - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Psidium guajava"
+    },
+    "Custard apple": {
+      "fruit": "Custard apple",
+      "slug": "sugar-apple",
+      "url": "https://frutopedia.com/en/fruit/sugar-apple",
+      "title": "Sugar Apple : Complete Guide | Frutopedia",
+      "scientific": "Annona squamosa"
+    },
+    "Rambutan": {
+      "fruit": "Rambutan",
+      "slug": "rambutan",
+      "url": "https://frutopedia.com/en/fruit/rambutan",
+      "title": "Rambutan - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Nephelium lappaceum"
+    },
+    "Wild banana": {
+      "fruit": "Wild banana",
+      "slug": "banana",
+      "url": "https://frutopedia.com/en/fruit/banana",
+      "title": "Banana - Nutrition Facts and Health Benefits | Frutopedia",
+      "scientific": "Musa"
+    }
+  }
+}
