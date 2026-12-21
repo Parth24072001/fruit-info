@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fruit Info — Tropical fruit notes from Fitshortie</title>
+  <meta name="description" content="Fruit Info collects tasting notes, fruit names, and photos from Fitshortie YouTube videos, Shorts, and Instagram posts by Simon and Tina." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #142016;
+      --leaf: #1f4d32;
+      --moss: #2f6b45;
+      --gold: #e8b84a;
+      --papaya: #ef6a3c;
+      --cream: #f6efe2;
+      --sand: #efe4cf;
+      --card: #fffaf1;
+      --muted: #5d6a5f;
+      --line: rgba(20, 32, 22, 0.12);
+      --shadow: 0 18px 40px rgba(20, 32, 22, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(232, 184, 74, 0.18), transparent 28%),
+        radial-gradient(circle at 90% 10%, rgba(239, 106, 60, 0.12), transparent 24%),
+        var(--cream);
+      font-family: Outfit, sans-serif;
+      line-height: 1.55;
+    }
+
+    img { max-width: 100%; display: block; background: #e7dcc6; }
+    img[data-broken="true"] { object-fit: contain; padding: 24px; }
+    a { color: inherit; }
+    button, input { font: inherit; }
+
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(246, 239, 226, 0.86);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-family: Fraunces, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .brand span {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--leaf);
+      color: var(--gold);
+      font-size: 1.1rem;
+    }
+
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--muted); font-weight: 500; }
+    nav a:hover { color: var(--leaf); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      padding: 56px 0 28px;
+      align-items: center;
+    }
+
+    .kicker {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(31, 77, 50, 0.08);
+      color: var(--leaf);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { font-family: Fraunces, serif; line-height: 1.15; margin: 0; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); margin: 16px 0; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 58ch; }
+
+    .hero-actions, .source-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .btn-primary { background: var(--leaf); color: white; }
+    .btn-ghost { background: white; border: 1px solid var(--line); }
+
+    .hero-visual {
+      position: relative;
+      min-height: 420px;
+    }
+    .hero-visual img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+    .stat-card {
+      position: absolute;
+      left: -12px;
+      bottom: 24px;
+      background: var(--card);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      min-width: 180px;
+    }
+    .stat-card strong { display: block; font-size: 1.3rem; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 18px 0 48px;
+    }
+    .stats article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .stats strong { display: block; font-size: 1.5rem; font-family: Fraunces, serif; }
+    .stats span { color: var(--muted); font-size: 0.92rem; }
+
+    section { padding: 28px 0 48px; scroll-margin-top: 88px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: end;
+      margin-bottom: 22px;
+    }
+    .section-head p { margin: 8px 0 0; color: var(--muted); max-width: 62ch; }
+
+    .about {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      background: var(--leaf);
+      color: white;
+      border-radius: 28px;
+      overflow: hidden;
+    }
+    .about img { width: 100%; height: 100%; object-fit: cover; min-height: 320px; }
+    .about-copy { padding: 32px; }
+    .about-copy p { color: rgba(255,255,255,0.84); }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .toolbar input {
+      flex: 1;
+      min-width: 220px;
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 999px;
+      padding: 12px 16px;
+    }
+    .chip {
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 999px;
+      padding: 10px 14px;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--leaf); color: white; border-color: var(--leaf); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(20, 32, 22, 0.05);
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      width: 100%;
+    }
+    .card img { width: 100%; height: 210px; object-fit: cover; background: var(--sand); }
+    .card-body { padding: 16px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--papaya);
+      margin-bottom: 6px;
+    }
+    .card h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .media-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      text-decoration: none;
+    }
+    .media-card img { width: 100%; height: 190px; object-fit: cover; background: #111; }
+    .media-card .card-body { min-height: 132px; }
+    .shorts .media-card img { height: 280px; }
+
+    .ig-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .ig-card {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      text-decoration: none;
+    }
+    .ig-card img { width: 180px; height: 100%; min-height: 180px; object-fit: cover; }
+
+    dialog {
+      width: min(1100px, calc(100% - 24px));
+      max-height: calc(100vh - 32px);
+      overflow: auto;
+      border: 0;
+      border-radius: 24px;
+      padding: 0;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .detail-grid, .compare-grid, .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .compare-grid, .tool-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .detail-block, .tool-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .detail-block h3, .tool-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .kv { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 6px 10px; font-size: 0.92rem; }
+    .kv span:nth-child(odd) { color: var(--muted); }
+    .kv span { overflow-wrap: anywhere; }
+    .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    select, .tool-card input {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: white;
+    }
+    dialog::backdrop { background: rgba(20, 32, 22, 0.55); }
+    .modal-img { width: 100%; height: 280px; object-fit: cover; }
+    .modal-body { padding: 22px; }
+    .modal-body p { color: var(--muted); }
+    .close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: white;
+      cursor: pointer;
+    }
+    .modal-wrap { position: relative; }
+
+    footer {
+      padding: 28px 0 48px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+
+    .empty { display: none; color: var(--muted); padding: 24px 0; }
+
+    @media (max-width: 900px) {
+      .hero, .about, .grid, .media-grid, .stats, .ig-grid, .ig-card, .tools, .detail-grid, .compare-grid, .tool-grid, .kv {
+        grid-template-columns: 1fr;
+      }
+      .hero-visual, .hero-visual img { min-height: 280px; height: 280px; }
+      .stat-card { left: 12px; }
+      nav { display: none; }
+      .ig-card img { width: 100%; height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span>F</span> Fruit Info</a>
+      <nav>
+        <a href="#fruits">Fruits</a>
+        <a href="#tools">Tools</a>
+        <a href="#videos">YouTube</a>
+        <a href="#shorts">Shorts</a>
+        <a href="#instagram">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div>
+        <div class="kicker">From YouTube, Shorts, and Instagram</div>
+        <h1>Tropical fruit notes, gathered in one place.</h1>
+        <p class="lead">
+          Fruit Info shares fruit names, tasting notes, and pictures taken from the public Fitshortie
+          channels of Simon and Tina. They hunt rare tropical fruit, film openings and tastings, and
+          post the same finds on YouTube and Instagram.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#fruits">Browse the fruit library</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw" target="_blank" rel="noreferrer">YouTube channel</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/fitshortie/?hl=en" target="_blank" rel="noreferrer">Instagram @fitshortie</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://i.ytimg.com/vi/OyodveSGuIw/maxresdefault.jpg" alt="Fitshortie fruit video thumbnail" />
+        <div class="stat-card">
+          <strong>Simon &amp; Tina</strong>
+          Raw-food fruit hunters
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <article><strong>1.95M</strong><span>YouTube subscribers</span></article>
+      <article><strong>2.3M</strong><span>Instagram followers</span></article>
+      <article><strong>1.3K+</strong><span>YouTube videos and Shorts</span></article>
+      <article><strong>10+ yrs</strong><span>Fruit hunting on camera</span></article>
+    </div>
+
+    <section id="about">
+      <div class="about">
+        <img src="https://i.ytimg.com/vi/NNC_-zT7o4o/maxresdefault.jpg" alt="Fitshortie opening a tropical fruit" />
+        <div class="about-copy">
+          <div class="kicker" style="background: rgba(255,255,255,0.12); color: var(--gold);">The source channels</div>
+          <h2>Simon and Tina, Fitshortie</h2>
+          <p>
+            Their YouTube about page says they eat mainly fruits, vegetables, nuts, and seeds, and that
+            they travel remote jungles to document tropical fruit, raw food, and travel. Their Instagram
+            bio names them Simon and Tina, Fruit and Vegan Travel.
+          </p>
+          <p>
+            This site does not replace their videos. Each fruit card keeps the tasting language from
+            their public posts and links back to the original YouTube or Instagram source.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fruits">
+      <div class="section-head">
+        <div>
+          <h2>Fruit library</h2>
+          <p>Open a card for the full fruit record: identity, taste, nutrition, growing, storage, languages, and source links.</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search durian, sapodilla, Bali, sweet..." />
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="sweet">Sweetest</button>
+        <button class="chip" data-filter="weird">Weirdest</button>
+        <button class="chip" data-filter="bali">Bali</button>
+        <button class="chip" data-filter="asia">Southeast Asia</button>
+        <button class="chip" data-filter="americas">Americas</button>
+      </div>
+      <div id="fruit-grid" class="grid"></div>
+      <p id="empty" class="empty">No fruits match that search.</p>
+    </section>
+
+    <section id="tools">
+      <div class="section-head">
+        <div>
+          <h2>Fruit tools</h2>
+          <p>Compare two fruits, scale nutrition by grams, and browse a simple seasonal calendar.</p>
+        </div>
+      </div>
+      <div class="tools">
+        <div class="tool-card">
+          <h3>Fruit comparison</h3>
+          <select id="compare-a"></select>
+          <select id="compare-b" style="margin-top:8px;"></select>
+          <div id="compare-result" class="compare-grid" style="margin-top:12px;"></div>
+        </div>
+        <div class="tool-card">
+          <h3>Nutrition calculator</h3>
+          <select id="calc-fruit"></select>
+          <input id="calc-grams" type="number" min="1" value="100" style="margin-top:8px;" />
+          <p id="calc-result" style="margin:12px 0 0; color: var(--muted);"></p>
+        </div>
+      </div>
+      <div class="tool-card" style="margin-top:18px;">
+        <h3>Seasonal fruit calendar</h3>
+        <div id="season-list" class="detail-grid"></div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="section-head">
+        <div>
+          <h2>YouTube videos</h2>
+          <p>Recent Fitshortie uploads, with the public thumbnail and a link to watch the original video.</p>
+        </div>
+      </div>
+      <div id="video-grid" class="media-grid"></div>
+    </section>
+
+    <section id="shorts">
+      <div class="section-head">
+        <div>
+          <h2>YouTube Shorts</h2>
+          <p>Short fruit openings and tastings, including pandanus, sapodilla, and jungle fruits.</p>
+        </div>
+      </div>
+      <div id="short-grid" class="media-grid shorts"></div>
+    </section>
+
+    <section id="instagram">
+      <div class="section-head">
+        <div>
+          <h2>Instagram posts and reels</h2>
+          <p>Public captions from @fitshortie, with fruit photos and a link back to the original post.</p>
+        </div>
+      </div>
+      <div id="ig-grid" class="ig-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Fruit Info is a fan-style information page built from public Fitshortie YouTube and Instagram posts.
+        Tasting notes are the creators’ own descriptions. They say they are not doctors. Fruit photos come
+        from Wikimedia Commons and YouTube thumbnails. Always check the original post before relying on a claim.
+      </p>
+      <div class="source-row">
+        <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw" target="_blank" rel="noreferrer">youtube.com/channel/UC7vTq7aY0zIbr8a2Fa0a_Zw</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/fitshortie/?hl=en" target="_blank" rel="noreferrer">instagram.com/fitshortie</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="fruit-modal">
+    <div class="modal-wrap">
+      <button class="close" id="close-modal" aria-label="Close">×</button>
+      <img class="modal-img" id="modal-img" alt="" />
+      <div class="modal-body">
+        <div class="tag" id="modal-tag"></div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-taste"></p>
+        <p id="modal-how"></p>
+        <p id="modal-source"></p>
+        <div id="modal-details" class="detail-grid"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    let fruits = [];
+    let fruitRecords = [];
+
+    const videos = [
+      { id: "NNC_-zT7o4o", title: "This Fruit Is Worth the Hype", note: "Screwpine, palmyra palm, and the top 5 sweetest fruits." },
+      { id: "tfkV9Jnnr7Y", title: "This Fruit Has the Brightest Colors", note: "Seeded banana, screwpine, longan, and sapodilla." },
+      { id: "OyodveSGuIw", title: "Top 10 Fruits That Changed Everything For Me", note: "Durian, guava, dragon fruit, gac, snake fruit, and more." },
+      { id: "mnqeA7IXnlQ", title: "This Fruit Is More Beautiful Inside", note: "A recent Fitshortie tasting video." },
+      { id: "faxvDVh33Fw", title: "3 Fruits That Taste Better Than They Look", note: "Short tasting video from the channel." },
+      { id: "Pogd8nP018U", title: "Top 10 Fruits That Are Impossible To Forget", note: "A recent top-10 fruit countdown." },
+      { id: "FgAOGiiOIeM", title: "This Fruit Is Nature's Candy", note: "Top 3 exotic fruits." },
+      { id: "cfGxoQSDwnY", title: "This Fruit Is a True Tropical Gem", note: "A tropical fruit the channel says is worth adding to a list." },
+      { id: "Yhk2WE48eLg", title: "The Most Incredible Fruits Worth Trying", note: "A recent long-form fruit roundup." }
+    ];
+
+    const shorts = [
+      { id: "sd0NwfTaFDQ", title: "The Most Amazing Fruit In The World", note: "Screwpine / pandanus opening and taste." },
+      { id: "3j6ReTxMeac", title: "Brown Sugar Fruit", note: "Sapodilla, also called chico." },
+      { id: "LxUgALEJuiI", title: "Top 5 Sweetest Fruits", note: "Sapodilla, longan, egg fruit, durian, cempedak." },
+      { id: "Ngar-dF014s", title: "This fruit tastes like alcohol!", note: "Kwai muk, sour like cherry liquor." }
+    ];
+
+    const instagram = [
+      {
+        title: "Top 5 Fruits In Bali",
+        caption: "5. Mangosteen, 4. Dragon fruit, 3. Utu, 2. Wani white mango, 1. Durian.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Durian_in_black.jpg",
+        url: "https://www.instagram.com/fitshortie/reel/CtbXyawBAaX/"
+      },
+      {
+        title: "Top 5 Fruits",
+        caption: "Tamarillo tastes like pizza sauce, soursop is sweet, sour and creamy, granadilla is sweet and floral, mangosteen is the queen, snake fruit has garlic texture with apple flavor.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Solanum_betaceum-IMG_0242.jpg",
+        url: "https://www.instagram.com/fitshortie/reel/C0giO7dBJxv/"
+      },
+      {
+        title: "TOP 9 Fruits in Vietnam",
+        caption: "Gac fruit, giant passion fruit, nipa palm, screwpine, kadsura, durian, custard apple, star apple, sapodilla.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Qua_Gac.JPG",
+        url: "https://www.instagram.com/fitshortie/reel/DHsaRihTL7K/"
+      },
+      {
+        title: "Top 5 weirdest fruits",
+        caption: "Gac fruit, nipa palm, screwpine, giant granadilla, and kadsura, which they say looks like alien dragon eggs.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Pandanus_utilis_fruit.JPG",
+        url: "https://www.instagram.com/fitshortie/reel/CttfUM-BvZj/"
+      },
+      {
+        title: "Top 5 Fruits In Costa Rica",
+        caption: "Biggest soursop, pink bananas, cupuaçu, cassabanana, and safou or butter pear.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Annona_muricata_1.jpg",
+        url: "https://www.instagram.com/fitshortie/reel/C0d9hqtB_Jq/"
+      },
+      {
+        title: "Top 3 Fruits High In Iron",
+        caption: "Strawberries, pomegranate, and red dragon fruit.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg",
+        url: "https://www.instagram.com/fitshortie/reel/Cr08IYHong1/"
+      },
+      {
+        title: "Know thy Artocarpus",
+        caption: "Jackfruit, cempedak, cempejack, tarap, and rare mentawak, with tasting notes for each.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_jackfruit_is_holding_on_to_the_tree.jpg",
+        url: "https://www.instagram.com/fitshortie/p/C03CIRChg1y/"
+      },
+      {
+        title: "Brown sugar fruit",
+        caption: "The sweetest, juiciest fruit ever. A truly ripe one can taste like pure brown sugar.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/0/00/%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg",
+        url: "https://www.instagram.com/fitshortie/reel/CtwLyqLBtG8/"
+      }
+    ];
+
+    const fruitGrid = document.getElementById("fruit-grid");
+    const empty = document.getElementById("empty");
+    const search = document.getElementById("search");
+    const modal = document.getElementById("fruit-modal");
+    let activeFilter = "all";
+
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function labelFor(key) {
+      return key.replace(/([A-Z])/g, " $1").replace(/^./, (char) => char.toUpperCase());
+    }
+
+    function displayValue(value) {
+      if (value === null || value === undefined || value === "") return "Not available from current research";
+      if (Array.isArray(value)) {
+        if (!value.length) return "Not available from current research";
+        if (typeof value[0] === "object") return value.map((item) => displayValue(item)).join("; ");
+        return value.join(", ");
+      }
+      if (typeof value === "object") return JSON.stringify(value);
+      return String(value);
+    }
+
+    function renderFields(title, data) {
+      const rows = Object.entries(data || {}).map(([key, value]) => `
+        <span>${escapeHtml(labelFor(key))}</span><span>${escapeHtml(displayValue(value))}</span>
+      `).join("");
+      return `<div class="detail-block"><h3>${escapeHtml(title)}</h3><div class="kv">${rows}</div></div>`;
+    }
+
+    function renderVarieties(varieties) {
+      if (!Array.isArray(varieties) || !varieties.length) {
+        return renderFields("5. Fruit Varieties", { varietyName: null });
+      }
+      return varieties.map((variety, index) =>
+        renderFields(`5. Fruit Varieties ${index + 1}: ${variety.varietyName || "Unnamed variety"}`, variety)
+      ).join("");
+    }
+
+    function fruitMatches(fruit) {
+      const q = search.value.trim().toLowerCase();
+      const record = fruitRecords.find((item) => item.card.name === fruit.name);
+      const tags = record ? record.advancedWebsiteFeatures.searchTags.join(" ") : fruit.tags.join(" ");
+      const scientific = record ? record.basicInformation.scientificName : "";
+      const languages = record ? Object.values(record.multilingualInformation).filter(Boolean).join(" ") : "";
+      const hay = [fruit.name, fruit.aka, fruit.taste, fruit.how, fruit.source, tags, scientific, languages].join(" ").toLowerCase();
+      const filterOk = activeFilter === "all" || fruit.tags.includes(activeFilter);
+      return filterOk && (!q || hay.includes(q));
+    }
+
+    function renderFruits() {
+      const visible = fruits.filter(fruitMatches);
+      fruitGrid.innerHTML = visible.map((fruit, index) => `
+        <button class="card" data-index="${fruits.indexOf(fruit)}">
+          <img src="${fruit.image}" alt="${fruit.name}" loading="lazy" />
+          <div class="card-body">
+            <div class="tag">${fruit.aka}</div>
+            <h3>${fruit.name}</h3>
+            <p>${fruit.taste}</p>
+          </div>
+        </button>
+      `).join("");
+      empty.style.display = visible.length ? "none" : "block";
+    }
+
+    function renderMedia(list, target, shortsMode) {
+      document.getElementById(target).innerHTML = list.map((item) => `
+        <a class="media-card" href="${shortsMode ? "https://www.youtube.com/shorts/" + item.id : "https://www.youtube.com/watch?v=" + item.id}" target="_blank" rel="noreferrer">
+          <img src="https://i.ytimg.com/vi/${item.id}/hqdefault.jpg" alt="${item.title}" loading="lazy" />
+          <div class="card-body">
+            <div class="tag">${shortsMode ? "YouTube Short" : "YouTube video"}</div>
+            <h3>${item.title}</h3>
+            <p>${item.note}</p>
+          </div>
+        </a>
+      `).join("");
+    }
+
+    function renderInstagram() {
+      document.getElementById("ig-grid").innerHTML = instagram.map((item) => `
+        <a class="ig-card" href="${item.url}" target="_blank" rel="noreferrer">
+          <img src="${item.image}" alt="${item.title}" loading="lazy" />
+          <div class="card-body">
+            <div class="tag">Instagram @fitshortie</div>
+            <h3>${item.title}</h3>
+            <p>${item.caption}</p>
+          </div>
+        </a>
+      `).join("");
+    }
+
+    fruitGrid.addEventListener("click", (event) => {
+      const card = event.target.closest(".card");
+      if (!card) return;
+      const fruit = fruits[Number(card.dataset.index)];
+      document.getElementById("modal-img").src = fruit.image;
+      document.getElementById("modal-img").alt = fruit.name;
+      document.getElementById("modal-tag").textContent = fruit.aka;
+      document.getElementById("modal-title").textContent = fruit.name;
+      document.getElementById("modal-taste").textContent = fruit.taste;
+      document.getElementById("modal-how").textContent = fruit.how;
+      document.getElementById("modal-source").innerHTML = `Source: <a href="${fruit.sourceUrl}" target="_blank" rel="noreferrer">${fruit.source}</a>`;
+      const record = fruitRecords.find((item) => item.card.name === fruit.name);
+      document.getElementById("modal-details").innerHTML = record ? [
+        renderFields("1. Basic Information", record.basicInformation),
+        renderFields("2. Physical Characteristics", record.physicalCharacteristics),
+        renderFields("3. Nutritional Information", record.nutritionalInformation),
+        renderFields("4. Health Information", record.healthInformation),
+        renderVarieties(record.fruitVarieties),
+        renderFields("6. Growing and Cultivation", record.growingAndCultivation),
+        renderFields("7. Storage and Consumption", record.storageAndConsumption),
+        renderFields("8. Culinary Uses", record.culinaryUses),
+        renderFields("9. Geographic Information", record.geographicInformation),
+        renderFields("10. Multilingual Information", record.multilingualInformation),
+        renderFields("11. History and Interesting Facts", record.historyAndInterestingFacts),
+        renderFields("12. SEO Information", record.seoInformation),
+        renderFields("13. Data Management", record.dataManagement),
+        renderFields("14. Advanced Website Features", record.advancedWebsiteFeatures),
+      ].join("") : "";
+      modal.showModal();
+    });
+
+    document.getElementById("close-modal").addEventListener("click", () => modal.close());
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) modal.close();
+    });
+
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach((item) => item.classList.remove("active"));
+        chip.classList.add("active");
+        activeFilter = chip.dataset.filter;
+        renderFruits();
+      });
+    });
+
+    search.addEventListener("input", renderFruits);
+
+    document.addEventListener("error", (event) => {
+      if (event.target.tagName === "IMG") {
+        event.target.dataset.broken = "true";
+        event.target.alt = event.target.alt || "Fruit photo unavailable";
+      }
+    }, true);
+
+    function fillSelect(id) {
+      document.getElementById(id).innerHTML = fruits.map((fruit) => `<option value="${fruit.name}">${fruit.name}</option>`).join("");
+    }
+
+    function parseNumber(value) {
+      if (!value) return null;
+      const match = String(value).match(/[\d.]+/);
+      return match ? Number(match[0]) : null;
+    }
+
+    function updateCompare() {
+      const a = fruitRecords.find((item) => item.card.name === document.getElementById("compare-a").value);
+      const b = fruitRecords.find((item) => item.card.name === document.getElementById("compare-b").value);
+      if (!a || !b) return;
+      document.getElementById("compare-result").innerHTML = [a, b].map((item) => `
+        <div class="detail-block">
+          <h3>${item.basicInformation.fruitName}</h3>
+          <div class="kv">
+            <span>Scientific name</span><span>${displayValue(item.basicInformation.scientificName)}</span>
+            <span>Taste</span><span>${displayValue(item.physicalCharacteristics.taste)}</span>
+            <span>Calories</span><span>${displayValue(item.nutritionalInformation.calories)}</span>
+            <span>Vitamin C</span><span>${displayValue(item.nutritionalInformation.vitaminC)}</span>
+            <span>Origin</span><span>${displayValue(item.basicInformation.origin)}</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function updateCalculator() {
+      const record = fruitRecords.find((item) => item.card.name === document.getElementById("calc-fruit").value);
+      const grams = Number(document.getElementById("calc-grams").value || 0);
+      if (!record) return;
+      const calories = parseNumber(record.nutritionalInformation.calories);
+      const vitaminC = parseNumber(record.nutritionalInformation.vitaminC);
+      if (calories === null) {
+        document.getElementById("calc-result").textContent = "Nutrition values for this fruit are not verified yet.";
+        return;
+      }
+      const factor = grams / 100;
+      document.getElementById("calc-result").textContent =
+        `${grams} g of ${record.basicInformation.fruitName}: about ${(calories * factor).toFixed(1)} kcal` +
+        (vitaminC === null ? "." : ` and ${(vitaminC * factor).toFixed(1)} mg vitamin C.`);
+    }
+
+    function renderTools() {
+      fillSelect("compare-a");
+      fillSelect("compare-b");
+      fillSelect("calc-fruit");
+      document.getElementById("compare-b").selectedIndex = Math.min(1, fruits.length - 1);
+      document.getElementById("compare-a").addEventListener("change", updateCompare);
+      document.getElementById("compare-b").addEventListener("change", updateCompare);
+      document.getElementById("calc-fruit").addEventListener("change", updateCalculator);
+      document.getElementById("calc-grams").addEventListener("input", updateCalculator);
+      document.getElementById("season-list").innerHTML = fruitRecords.map((item) => `
+        <div class="detail-block">
+          <h3>${item.basicInformation.fruitName}</h3>
+          <p>${displayValue(item.basicInformation.season)}</p>
+        </div>
+      `).join("");
+      updateCompare();
+      updateCalculator();
+    }
+
+    async function loadFruits() {
+      const response = await fetch("data/fruits.json");
+      const payload = await response.json();
+      fruitRecords = payload.fruits;
+      fruits = fruitRecords.map((item) => item.card);
+      renderFruits();
+      renderTools();
+    }
+
+    loadFruits().catch(() => {
+      empty.style.display = "block";
+      empty.textContent = "Could not load data/fruits.json. Open the site through a local server.";
+    });
+    renderMedia(videos, "video-grid", false);
+    renderMedia(shorts, "short-grid", true);
+    renderInstagram();
+  </script>
+</body>
+</html>
